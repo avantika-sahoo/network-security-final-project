@@ -1,0 +1,17 @@
+{
+    "category": "tcp_only",
+    "sequence": [
+        ["tcp", 26363],
+        ["tcp", 35408],
+        ["tcp", 20573],
+        ["tcp", 14270],
+        ["tcp", 38501],
+        ["tcp", 42412],
+        ["tcp", 10503]
+    ],
+    "knock_len": 7,
+    "delay_base": 0.5,
+    "source_ip": "192.168.56.20",
+    "target_ip": "192.168.56.10",
+    "recognition_only": true
+}

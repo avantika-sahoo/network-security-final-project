@@ -1,0 +1,113 @@
+{
+    "total_captures": 949,
+    "total_feature_records": 946,
+    "predictive_features": 29,
+    "class_distribution": {
+        "benign": 350,
+        "scan": 349,
+        "knock": 250
+    },
+    "feature_class_distribution": {
+        "benign": 347,
+        "scan": 349,
+        "knock": 250
+    },
+    "collection_origin": {
+        "current_collection": 620,
+        "legacy_independent": 329
+    },
+    "classes": {
+        "benign": {
+            "total_captures": 350,
+            "feature_records": 347,
+            "subtype_distribution": {
+                "heartbeat": 15,
+                "file_download": 15,
+                "dns_lookup": 20,
+                "icmp_check": 15,
+                "tcp_bulk": 15,
+                "repeated_requests": 15,
+                "https_browsing": 20,
+                "sftp_transfer": 15,
+                "sensor_polling": 15,
+                "ssh_cli": 15,
+                "rest_api": 20,
+                "http_browsing": 20,
+                "udp_bulk": 15,
+                "failed_auth": 15,
+                "concurrent_requests": 20,
+                "retry_failover": 31,
+                "health_check": 41,
+                "multi_service": 28
+            },
+            "hard_case_distribution": {
+                "0": 250,
+                "1": 100
+            },
+            "feature_hard_case_distribution": {
+                "0": 247,
+                "1": 100
+            }
+        },
+        "scan": {
+            "total_captures": 349,
+            "feature_records": 349,
+            "subtype_distribution": {
+                "udp": 65,
+                "tcp_connect": 60,
+                "tcp_syn": 70,
+                "tcp_fin": 15,
+                "tcp_ack": 15,
+                "tcp_null": 15,
+                "tcp_xmas": 10,
+                "nmap_fewports": 36,
+                "custom_slow": 26,
+                "nmap_slow": 37
+            },
+            "hard_case_distribution": {
+                "0": 250,
+                "1": 99
+            },
+            "feature_hard_case_distribution": {
+                "0": 250,
+                "1": 99
+            }
+        },
+        "knock": {
+            "total_captures": 250,
+            "feature_records": 250,
+            "subtype_distribution": {
+                "sequential_tcp_only": 120,
+                "knock": 130
+            },
+            "hard_case_distribution": {
+                "0": 150,
+                "1": 100
+            },
+            "feature_hard_case_distribution": {
+                "0": 150,
+                "1": 100
+            }
+        }
+    },
+    "excluded_from_feature_extraction": [
+        {
+            "run_id": "r0085",
+            "label": "benign",
+            "subtype": "dns_lookup",
+            "reason": "Fewer than two usable outgoing packets"
+        },
+        {
+            "run_id": "r0126",
+            "label": "benign",
+            "subtype": "dns_lookup",
+            "reason": "Fewer than two usable outgoing packets"
+        },
+        {
+            "run_id": "r0169",
+            "label": "benign",
+            "subtype": "dns_lookup",
+            "reason": "Fewer than two usable outgoing packets"
+        }
+    ]
+}

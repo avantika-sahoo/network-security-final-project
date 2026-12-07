@@ -1,0 +1,751 @@
+run_id,label,group_id,subtype,tool,fw_mode,src_ip,hard_case,seq_id,knock_len,delay_base,jitter,n_decoys,decoy_pos,knock_proto,params
+r0001,benign,benign_cfg29,multi_service,client_app,REJECT,192.168.56.67,1,,,,,,,,"{""ports"": [443, 3000], ""think"": 0.3}"
+r0002,benign,benign_cfg04,web_browse,client_app,REJECT,192.168.56.54,0,,,,,,,,"{""nmin"": 1, ""nmax"": 6, ""think"": 2.0, ""scale"": 1.0, ""port"": ""mixed""}"
+r0003,benign,benign_cfg20,bulk_iperf,client_app,REJECT,192.168.56.72,0,,,,,,,,"{""streams"": 3}"
+r0004,knock,knock_cfg43,knock,hping3,DROP,192.168.56.64,1,43.0,4.0,0.2,0.5,0.0,,tcp,
+r0005,knock,knock_cfg26,knock,scapy,DROP,192.168.56.30,0,26.0,6.0,1.0,0.2,0.0,,tcp,
+r0006,benign,benign_cfg26,multi_service,client_app,DROP,192.168.56.61,1,,,,,,,,"{""ports"": [443, 5201], ""think"": 0.3}"
+r0007,benign,benign_cfg06,web_browse,client_app,REJECT,192.168.56.29,0,,,,,,,,"{""nmin"": 1, ""nmax"": 7, ""think"": 2.0, ""scale"": 3.0, ""port"": ""mixed""}"
+r0008,scan,scan_cfg30,nmap_stealth,nmap,DROP,192.168.56.42,0,,,,,,,,"{""flag"": ""NULL"", ""n_ports"": 100}"
+r0009,benign,benign_cfg33,multi_service,client_app,REJECT,192.168.56.30,1,,,,,,,,"{""ports"": [22, 8080, 5201, 80, 3000], ""think"": 1.0}"
+r0010,knock,knock_cfg13,knock,nc,REJECT,192.168.56.23,0,13.0,3.0,2.0,0.2,0.0,,udp,
+r0011,scan,scan_cfg36,masscan,masscan,DROP,192.168.56.43,0,,,,,,,,"{""rate"": 1000.0, ""n_ports"": 1000}"
+r0012,benign,benign_cfg49,retry_failover,client_app,REJECT,192.168.56.44,1,,,,,,,,"{""base_port"": 5000, ""k"": 3, ""interval"": 0.5}"
+r0013,benign,benign_cfg32,multi_service,client_app,DROP,192.168.56.23,1,,,,,,,,"{""ports"": [22, 3000, 8443, 8080, 80], ""think"": 0.3}"
+r0014,benign,benign_cfg07,web_browse,client_app,DROP,192.168.56.72,0,,,,,,,,"{""nmin"": 2, ""nmax"": 4, ""think"": 4.0, ""scale"": 1.0, ""port"": ""80""}"
+r0015,scan,scan_cfg02,nmap_syn_fast,nmap,REJECT,192.168.56.64,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 100}"
+r0016,scan,scan_cfg30,nmap_stealth,nmap,DROP,192.168.56.70,0,,,,,,,,"{""flag"": ""NULL"", ""n_ports"": 100}"
+r0017,knock,knock_cfg12,knock,scapy,DROP,192.168.56.63,0,12.0,7.0,0.05,0.2,0.0,,tcp,
+r0018,scan,scan_cfg38,hping3_sweep,hping3,DROP,192.168.56.62,0,,,,,,,,"{""start"": 20, ""count"": 46, ""interval"": 1.0}"
+r0019,knock,knock_cfg08,knock,nc,DROP,192.168.56.37,0,8.0,3.0,2.0,0.0,0.0,,tcp,
+r0020,benign,benign_cfg30,multi_service,client_app,REJECT,192.168.56.57,1,,,,,,,,"{""ports"": [3000, 8443, 443, 8080], ""think"": 2.0}"
+r0021,benign,benign_cfg16,bulk_iperf,client_app,DROP,192.168.56.36,0,,,,,,,,"{""streams"": 2}"
+r0022,knock,knock_cfg14,knock,nc,REJECT,192.168.56.57,0,14.0,5.0,2.0,0.2,0.0,,tcp,
+r0023,scan,scan_cfg16,nmap_top,nmap,REJECT,192.168.56.29,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0024,knock,knock_cfg00,knock,hping3,REJECT,192.168.56.33,0,0.0,6.0,1.0,0.0,0.0,,tcp,
+r0025,knock,knock_cfg39,knock,nc,REJECT,192.168.56.26,0,39.0,8.0,2.0,0.0,0.0,,tcp,
+r0026,benign,benign_cfg38,health_check,client_app,REJECT,192.168.56.49,1,,,,,,,,"{""ports"": [22, 80, 111, 443, 3306, 5432, 8000, 8080, 8443, 9090], ""mode"": ""full"", ""g"": 1.0, ""timeout"": 1.0}"
+r0027,benign,benign_cfg24,icmp_ping,client_app,DROP,192.168.56.46,0,,,,,,,,"{""interval"": 0.5}"
+r0028,knock,knock_cfg12,knock,hping3,DROP,192.168.56.43,1,12.0,7.0,0.5,0.5,3.0,before,tcp,
+r0029,benign,benign_cfg10,web_browse,client_app,DROP,192.168.56.68,0,,,,,,,,"{""nmin"": 1, ""nmax"": 5, ""think"": 4.0, ""scale"": 0.3, ""port"": ""80""}"
+r0030,scan,scan_cfg32,masscan,masscan,REJECT,192.168.56.51,0,,,,,,,,"{""rate"": 2000.0, ""n_ports"": 100}"
+r0031,scan,scan_cfg46,custom_slow,python_script,REJECT,192.168.56.46,1,,,,,,,,"{""n_ports"": 6, ""delay"": 0.2, ""jitter"": 0.2, ""order"": ""random""}"
+r0032,benign,benign_cfg47,retry_single,client_app,DROP,192.168.56.37,1,,,,,,,,"{""port"": 8443, ""n"": 5, ""sched"": ""fixed"", ""base"": 2.0}"
+r0033,knock,knock_cfg20,knock,hping3,REJECT,192.168.56.74,1,20.0,5.0,1.0,0.0,2.0,before,udp,
+r0034,knock,knock_cfg09,knock,nc,REJECT,192.168.56.46,1,9.0,6.0,5.0,0.5,0.0,,tcp,
+r0035,scan,scan_cfg11,nmap_connect,nmap,DROP,192.168.56.22,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0036,scan,scan_cfg19,nmap_slow,nmap,DROP,192.168.56.63,1,,,,,,,,"{""mode"": ""T1"", ""delay"": 15.0, ""n_ports"": 11}"
+r0037,knock,knock_cfg32,knock,scapy,DROP,192.168.56.62,1,32.0,4.0,0.5,0.0,1.0,between,mixed,
+r0038,scan,scan_cfg18,nmap_top,nmap,REJECT,192.168.56.36,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 20}"
+r0039,scan,scan_cfg15,nmap_top,nmap,DROP,192.168.56.59,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 100}"
+r0040,benign,benign_cfg11,web_api,client_app,DROP,192.168.56.22,0,,,,,,,,"{""mean_gap"": 0.05, ""port"": 443}"
+r0041,scan,scan_cfg37,hping3_sweep,hping3,REJECT,192.168.56.77,0,,,,,,,,"{""start"": 1, ""count"": 32, ""interval"": 1.0}"
+r0042,knock,knock_cfg27,knock,nc,DROP,192.168.56.35,1,27.0,8.0,5.0,0.5,0.0,,tcp,
+r0043,benign,benign_cfg01,web_browse,client_app,DROP,192.168.56.51,0,,,,,,,,"{""nmin"": 2, ""nmax"": 5, ""think"": 4.0, ""scale"": 0.3, ""port"": ""443""}"
+r0044,benign,benign_cfg16,bulk_iperf,client_app,DROP,192.168.56.25,0,,,,,,,,"{""streams"": 2}"
+r0045,knock,knock_cfg32,knock,hping3,REJECT,192.168.56.48,1,32.0,4.0,1.0,0.5,1.0,before,udp,
+r0046,scan,scan_cfg20,nmap_slow,nmap,DROP,192.168.56.72,1,,,,,,,,"{""mode"": ""T2"", ""delay"": 0.4, ""n_ports"": 23}"
+r0047,knock,knock_cfg39,knock,knock_client,DROP,192.168.56.57,1,39.0,8.0,2.0,0.5,0.0,,tcp,
+r0048,benign,benign_cfg00,web_browse,client_app,REJECT,192.168.56.71,0,,,,,,,,"{""nmin"": 3, ""nmax"": 4, ""think"": 4.0, ""scale"": 1.0, ""port"": ""443""}"
+r0049,knock,knock_cfg43,knock,nc,DROP,192.168.56.43,0,43.0,4.0,0.05,0.2,0.0,,tcp,
+r0050,knock,knock_cfg29,knock,nc,DROP,192.168.56.77,0,29.0,8.0,0.2,0.0,0.0,,udp,
+r0051,knock,knock_cfg40,knock,hping3,DROP,192.168.56.58,1,40.0,5.0,0.2,0.5,2.0,before,tcp,
+r0052,knock,knock_cfg47,knock,scapy,REJECT,192.168.56.45,1,47.0,3.0,0.05,0.5,1.0,between,udp,
+r0053,scan,scan_cfg02,nmap_syn_fast,nmap,REJECT,192.168.56.63,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 100}"
+r0054,knock,knock_cfg43,knock,knock_client,DROP,192.168.56.43,0,43.0,4.0,5.0,0.0,0.0,,udp,
+r0055,knock,knock_cfg49,knock,hping3,REJECT,192.168.56.53,0,49.0,7.0,5.0,0.0,0.0,,mixed,
+r0056,scan,scan_cfg40,hping3_sweep,hping3,REJECT,192.168.56.63,0,,,,,,,,"{""start"": 1000, ""count"": 38, ""interval"": 1.0}"
+r0057,scan,scan_cfg12,nmap_connect,nmap,DROP,192.168.56.77,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0058,benign,benign_cfg08,web_browse,client_app,DROP,192.168.56.53,0,,,,,,,,"{""nmin"": 2, ""nmax"": 8, ""think"": 4.0, ""scale"": 0.3, ""port"": ""80""}"
+r0059,scan,scan_cfg18,nmap_top,nmap,DROP,192.168.56.79,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 20}"
+r0060,benign,benign_cfg49,retry_failover,client_app,DROP,192.168.56.62,1,,,,,,,,"{""base_port"": 5000, ""k"": 3, ""interval"": 0.5}"
+r0061,benign,benign_cfg16,bulk_iperf,client_app,DROP,192.168.56.34,0,,,,,,,,"{""streams"": 2}"
+r0062,scan,scan_cfg38,hping3_sweep,hping3,DROP,192.168.56.61,0,,,,,,,,"{""start"": 20, ""count"": 26, ""interval"": 1.0}"
+r0063,benign,benign_cfg19,bulk_iperf,client_app,REJECT,192.168.56.26,0,,,,,,,,"{""streams"": 1}"
+r0064,knock,knock_cfg25,knock,hping3,DROP,192.168.56.35,1,25.0,7.0,2.0,0.5,0.0,,tcp,
+r0065,scan,scan_cfg48,custom_slow,python_script,DROP,192.168.56.56,1,,,,,,,,"{""n_ports"": 8, ""delay"": 0.05, ""jitter"": 0.0, ""order"": ""sorted""}"
+r0066,scan,scan_cfg20,nmap_slow,nmap,DROP,192.168.56.60,1,,,,,,,,"{""mode"": ""T2"", ""delay"": 0.4, ""n_ports"": 23}"
+r0067,scan,scan_cfg14,nmap_top,nmap,REJECT,192.168.56.70,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 20}"
+r0068,scan,scan_cfg16,nmap_top,nmap,DROP,192.168.56.61,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0069,benign,benign_cfg36,health_check,client_app,DROP,192.168.56.58,1,,,,,,,,"{""ports"": [111, 443, 5201, 5432, 8000, 8443], ""mode"": ""full"", ""g"": 0.05, ""timeout"": 2.0}"
+r0070,benign,benign_cfg40,health_check,client_app,DROP,192.168.56.80,1,,,,,,,,"{""ports"": [22, 25, 80, 6379, 9090], ""mode"": ""synonly"", ""g"": 0.05, ""timeout"": 1.0}"
+r0071,scan,scan_cfg21,nmap_slow,nmap,DROP,192.168.56.42,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 1.0, ""n_ports"": 18}"
+r0072,benign,benign_cfg46,retry_single,client_app,DROP,192.168.56.43,1,,,,,,,,"{""port"": 8443, ""n"": 6, ""sched"": ""fixed"", ""base"": 2.0}"
+r0073,scan,scan_cfg45,custom_slow,python_script,REJECT,192.168.56.32,1,,,,,,,,"{""n_ports"": 5, ""delay"": 0.05, ""jitter"": 0.0, ""order"": ""sorted""}"
+r0074,benign,benign_cfg28,multi_service,client_app,DROP,192.168.56.34,1,,,,,,,,"{""ports"": [8443, 80, 3000, 8080], ""think"": 2.0}"
+r0075,benign,benign_cfg11,web_api,client_app,REJECT,192.168.56.69,0,,,,,,,,"{""mean_gap"": 0.05, ""port"": 443}"
+r0076,knock,knock_cfg11,knock,knock_client,DROP,192.168.56.22,1,11.0,7.0,2.0,0.0,1.0,before,tcp,
+r0077,knock,knock_cfg16,knock,knock_client,REJECT,192.168.56.28,1,16.0,5.0,2.0,0.5,0.0,,udp,
+r0078,scan,scan_cfg15,nmap_top,nmap,DROP,192.168.56.63,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 100}"
+r0079,knock,knock_cfg41,knock,nc,REJECT,192.168.56.46,1,41.0,8.0,0.2,0.0,3.0,between,tcp,
+r0080,scan,scan_cfg30,nmap_stealth,nmap,REJECT,192.168.56.34,0,,,,,,,,"{""flag"": ""NULL"", ""n_ports"": 100}"
+r0081,benign,benign_cfg35,health_check,client_app,REJECT,192.168.56.41,1,,,,,,,,"{""ports"": [8443, 111, 5432, 8000, 25, 22], ""mode"": ""full"", ""g"": 0.5, ""timeout"": 1.0}"
+r0082,scan,scan_cfg39,hping3_sweep,hping3,DROP,192.168.56.68,0,,,,,,,,"{""start"": 75, ""count"": 24, ""interval"": 0.5}"
+r0083,benign,benign_cfg46,retry_single,client_app,DROP,192.168.56.52,1,,,,,,,,"{""port"": 8443, ""n"": 6, ""sched"": ""fixed"", ""base"": 2.0}"
+r0084,scan,scan_cfg27,nmap_udp,nmap,DROP,192.168.56.60,0,,,,,,,,"{""n_ports"": 100}"
+r0085,benign,benign_cfg23,icmp_ping,client_app,REJECT,192.168.56.49,0,,,,,,,,"{""interval"": 0.2}"
+r0086,knock,knock_cfg14,knock,hping3,DROP,192.168.56.49,0,14.0,5.0,1.0,0.0,0.0,,tcp,
+r0087,scan,scan_cfg05,nmap_syn_fast,nmap,REJECT,192.168.56.68,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 1000}"
+r0088,benign,benign_cfg39,health_check,client_app,DROP,192.168.56.38,1,,,,,,,,"{""ports"": [5201, 8443, 80, 8000, 8080, 9090, 111], ""mode"": ""full"", ""g"": 0.1, ""timeout"": 1.0}"
+r0089,scan,scan_cfg18,nmap_top,nmap,REJECT,192.168.56.25,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 20}"
+r0090,benign,benign_cfg49,retry_failover,client_app,REJECT,192.168.56.76,1,,,,,,,,"{""base_port"": 5000, ""k"": 3, ""interval"": 0.5}"
+r0091,knock,knock_cfg42,knock,nc,REJECT,192.168.56.34,1,42.0,3.0,0.2,0.5,3.0,before,udp,
+r0092,scan,scan_cfg34,masscan,masscan,DROP,192.168.56.28,0,,,,,,,,"{""rate"": 2000.0, ""n_ports"": 1000}"
+r0093,knock,knock_cfg13,knock,nc,REJECT,192.168.56.63,1,13.0,3.0,0.05,0.0,1.0,before,tcp,
+r0094,scan,scan_cfg26,nmap_udp,nmap,DROP,192.168.56.34,0,,,,,,,,"{""n_ports"": 20}"
+r0095,benign,benign_cfg34,health_check,client_app,DROP,192.168.56.34,1,,,,,,,,"{""ports"": [80, 111, 3306, 5201, 5432, 6379, 8000, 8080, 9090], ""mode"": ""synonly"", ""g"": 0.1, ""timeout"": 1.0}"
+r0096,knock,knock_cfg21,knock,knock_client,REJECT,192.168.56.70,0,21.0,3.0,0.05,0.2,0.0,,udp,
+r0097,benign,benign_cfg47,retry_single,client_app,REJECT,192.168.56.73,1,,,,,,,,"{""port"": 8443, ""n"": 5, ""sched"": ""fixed"", ""base"": 2.0}"
+r0098,scan,scan_cfg33,masscan,masscan,DROP,192.168.56.49,0,,,,,,,,"{""rate"": 10000.0, ""n_ports"": 1000}"
+r0099,scan,scan_cfg18,nmap_top,nmap,DROP,192.168.56.42,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 20}"
+r0100,knock,knock_cfg40,knock,scapy,REJECT,192.168.56.63,0,40.0,5.0,0.2,0.0,0.0,,tcp,
+r0101,knock,knock_cfg38,knock,nc,DROP,192.168.56.36,0,38.0,7.0,2.0,0.2,0.0,,tcp,
+r0102,benign,benign_cfg14,web_api,client_app,DROP,192.168.56.29,0,,,,,,,,"{""mean_gap"": 0.2, ""port"": 443}"
+r0103,knock,knock_cfg21,knock,nc,REJECT,192.168.56.60,0,21.0,3.0,1.0,0.0,0.0,,udp,
+r0104,scan,scan_cfg10,nmap_connect,nmap,DROP,192.168.56.37,0,,,,,,,,"{""timing"": ""T4"", ""n_ports"": 100}"
+r0105,knock,knock_cfg45,knock,scapy,REJECT,192.168.56.31,1,45.0,6.0,2.0,0.5,0.0,,udp,
+r0106,knock,knock_cfg44,knock,nc,REJECT,192.168.56.71,1,44.0,6.0,0.2,0.2,2.0,before,udp,
+r0107,knock,knock_cfg23,knock,scapy,REJECT,192.168.56.69,1,23.0,6.0,0.2,0.5,0.0,,tcp,
+r0108,scan,scan_cfg26,nmap_udp,nmap,DROP,192.168.56.38,0,,,,,,,,"{""n_ports"": 20}"
+r0109,scan,scan_cfg48,custom_slow,python_script,REJECT,192.168.56.40,1,,,,,,,,"{""n_ports"": 8, ""delay"": 0.05, ""jitter"": 0.0, ""order"": ""sorted""}"
+r0110,benign,benign_cfg13,web_api,client_app,REJECT,192.168.56.60,0,,,,,,,,"{""mean_gap"": 1.0, ""port"": 443}"
+r0111,scan,scan_cfg33,masscan,masscan,REJECT,192.168.56.21,0,,,,,,,,"{""rate"": 10000.0, ""n_ports"": 1000}"
+r0112,benign,benign_cfg02,web_browse,client_app,DROP,192.168.56.38,0,,,,,,,,"{""nmin"": 1, ""nmax"": 4, ""think"": 0.5, ""scale"": 1.0, ""port"": ""80""}"
+r0113,benign,benign_cfg09,web_browse,client_app,DROP,192.168.56.41,0,,,,,,,,"{""nmin"": 1, ""nmax"": 6, ""think"": 0.5, ""scale"": 0.3, ""port"": ""443""}"
+r0114,scan,scan_cfg31,nmap_stealth,nmap,REJECT,192.168.56.72,0,,,,,,,,"{""flag"": ""XMAS"", ""n_ports"": 1000}"
+r0115,knock,knock_cfg45,knock,nc,REJECT,192.168.56.30,1,45.0,6.0,1.0,0.5,0.0,,tcp,
+r0116,knock,knock_cfg13,knock,hping3,DROP,192.168.56.52,0,13.0,3.0,5.0,0.0,0.0,,mixed,
+r0117,knock,knock_cfg15,knock,hping3,REJECT,192.168.56.36,0,15.0,6.0,2.0,0.2,0.0,,tcp,
+r0118,benign,benign_cfg14,web_api,client_app,REJECT,192.168.56.30,0,,,,,,,,"{""mean_gap"": 0.2, ""port"": 443}"
+r0119,knock,knock_cfg35,knock,hping3,REJECT,192.168.56.29,0,35.0,3.0,0.05,0.2,0.0,,tcp,
+r0120,knock,knock_cfg36,knock,scapy,DROP,192.168.56.75,0,36.0,4.0,1.0,0.2,0.0,,mixed,
+r0121,scan,scan_cfg42,nmap_fewports,nmap,REJECT,192.168.56.72,1,,,,,,,,"{""n_ports"": 8}"
+r0122,scan,scan_cfg36,masscan,masscan,DROP,192.168.56.46,0,,,,,,,,"{""rate"": 1000.0, ""n_ports"": 1000}"
+r0123,knock,knock_cfg10,knock,knock_client,REJECT,192.168.56.68,1,10.0,5.0,0.2,0.5,0.0,,tcp,
+r0124,scan,scan_cfg24,nmap_slow,nmap,DROP,192.168.56.78,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 1.0, ""n_ports"": 28}"
+r0125,benign,benign_cfg12,web_api,client_app,REJECT,192.168.56.59,0,,,,,,,,"{""mean_gap"": 0.05, ""port"": 443}"
+r0126,knock,knock_cfg00,knock,knock_client,DROP,192.168.56.46,1,0.0,6.0,5.0,0.2,1.0,between,tcp,
+r0127,scan,scan_cfg23,nmap_slow,nmap,REJECT,192.168.56.47,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 5.0, ""n_ports"": 7}"
+r0128,benign,benign_cfg14,web_api,client_app,REJECT,192.168.56.48,0,,,,,,,,"{""mean_gap"": 0.2, ""port"": 443}"
+r0129,scan,scan_cfg11,nmap_connect,nmap,DROP,192.168.56.73,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0130,benign,benign_cfg38,health_check,client_app,DROP,192.168.56.49,1,,,,,,,,"{""ports"": [22, 80, 111, 443, 3306, 5432, 8000, 8080, 8443, 9090], ""mode"": ""full"", ""g"": 1.0, ""timeout"": 1.0}"
+r0131,benign,benign_cfg21,icmp_ping,client_app,DROP,192.168.56.43,0,,,,,,,,"{""interval"": 0.01}"
+r0132,knock,knock_cfg34,knock,knock_client,REJECT,192.168.56.60,1,34.0,3.0,0.05,0.5,0.0,,udp,
+r0133,benign,benign_cfg49,retry_failover,client_app,REJECT,192.168.56.40,1,,,,,,,,"{""base_port"": 5000, ""k"": 3, ""interval"": 0.5}"
+r0134,benign,benign_cfg35,health_check,client_app,DROP,192.168.56.33,1,,,,,,,,"{""ports"": [8443, 111, 5432, 8000, 25, 22], ""mode"": ""full"", ""g"": 0.5, ""timeout"": 1.0}"
+r0135,knock,knock_cfg16,knock,nc,DROP,192.168.56.62,0,16.0,5.0,0.5,0.0,0.0,,mixed,
+r0136,benign,benign_cfg15,web_api,client_app,REJECT,192.168.56.66,0,,,,,,,,"{""mean_gap"": 1.0, ""port"": 80}"
+r0137,knock,knock_cfg49,knock,hping3,REJECT,192.168.56.68,1,49.0,7.0,0.2,0.0,1.0,before,tcp,
+r0138,scan,scan_cfg37,hping3_sweep,hping3,DROP,192.168.56.68,0,,,,,,,,"{""start"": 1, ""count"": 32, ""interval"": 1.0}"
+r0139,knock,knock_cfg42,knock,nc,REJECT,192.168.56.26,0,42.0,3.0,1.0,0.2,0.0,,tcp,
+r0140,knock,knock_cfg08,knock,hping3,DROP,192.168.56.45,1,8.0,3.0,0.5,0.0,3.0,before,tcp,
+r0141,knock,knock_cfg13,knock,scapy,REJECT,192.168.56.54,0,13.0,3.0,0.5,0.2,0.0,,udp,
+r0142,knock,knock_cfg36,knock,nc,REJECT,192.168.56.59,1,36.0,4.0,5.0,0.2,1.0,after,tcp,
+r0143,knock,knock_cfg37,knock,scapy,DROP,192.168.56.80,1,37.0,7.0,0.5,0.2,2.0,after,mixed,
+r0144,scan,scan_cfg42,nmap_fewports,nmap,DROP,192.168.56.31,1,,,,,,,,"{""n_ports"": 8}"
+r0145,knock,knock_cfg34,knock,knock_client,REJECT,192.168.56.21,1,34.0,3.0,1.0,0.5,0.0,,udp,
+r0146,benign,benign_cfg34,health_check,client_app,REJECT,192.168.56.54,1,,,,,,,,"{""ports"": [80, 111, 3306, 5201, 5432, 6379, 8000, 8080, 9090], ""mode"": ""synonly"", ""g"": 0.1, ""timeout"": 1.0}"
+r0147,benign,benign_cfg09,web_browse,client_app,DROP,192.168.56.50,0,,,,,,,,"{""nmin"": 1, ""nmax"": 6, ""think"": 0.5, ""scale"": 0.3, ""port"": ""443""}"
+r0148,benign,benign_cfg40,health_check,client_app,REJECT,192.168.56.48,1,,,,,,,,"{""ports"": [22, 25, 80, 6379, 9090], ""mode"": ""synonly"", ""g"": 0.05, ""timeout"": 1.0}"
+r0149,knock,knock_cfg12,knock,scapy,REJECT,192.168.56.47,0,12.0,7.0,1.0,0.0,0.0,,tcp,
+r0150,scan,scan_cfg22,nmap_slow,nmap,REJECT,192.168.56.33,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 5.0, ""n_ports"": 14}"
+r0151,benign,benign_cfg17,bulk_iperf,client_app,DROP,192.168.56.69,0,,,,,,,,"{""streams"": 3}"
+r0152,knock,knock_cfg05,knock,nc,DROP,192.168.56.70,1,5.0,3.0,2.0,0.5,0.0,,mixed,
+r0153,knock,knock_cfg06,knock,nc,DROP,192.168.56.22,0,6.0,7.0,2.0,0.0,0.0,,tcp,
+r0154,knock,knock_cfg45,knock,nc,REJECT,192.168.56.47,0,45.0,6.0,5.0,0.0,0.0,,udp,
+r0155,benign,benign_cfg10,web_browse,client_app,DROP,192.168.56.29,0,,,,,,,,"{""nmin"": 1, ""nmax"": 5, ""think"": 4.0, ""scale"": 0.3, ""port"": ""80""}"
+r0156,scan,scan_cfg31,nmap_stealth,nmap,REJECT,192.168.56.45,0,,,,,,,,"{""flag"": ""XMAS"", ""n_ports"": 1000}"
+r0157,benign,benign_cfg44,retry_single,client_app,REJECT,192.168.56.66,1,,,,,,,,"{""port"": 5432, ""n"": 3, ""sched"": ""fixed"", ""base"": 2.0}"
+r0158,benign,benign_cfg07,web_browse,client_app,DROP,192.168.56.48,0,,,,,,,,"{""nmin"": 2, ""nmax"": 4, ""think"": 4.0, ""scale"": 1.0, ""port"": ""80""}"
+r0159,knock,knock_cfg06,knock,scapy,DROP,192.168.56.41,1,6.0,7.0,0.2,0.5,0.0,,mixed,
+r0160,scan,scan_cfg19,nmap_slow,nmap,DROP,192.168.56.37,1,,,,,,,,"{""mode"": ""T1"", ""delay"": 15.0, ""n_ports"": 11}"
+r0161,scan,scan_cfg17,nmap_top,nmap,REJECT,192.168.56.78,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 20}"
+r0162,scan,scan_cfg06,nmap_syn_fast,nmap,DROP,192.168.56.36,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 100}"
+r0163,benign,benign_cfg47,retry_single,client_app,DROP,192.168.56.62,1,,,,,,,,"{""port"": 8443, ""n"": 5, ""sched"": ""fixed"", ""base"": 2.0}"
+r0164,benign,benign_cfg36,health_check,client_app,DROP,192.168.56.34,1,,,,,,,,"{""ports"": [111, 443, 5201, 5432, 8000, 8443], ""mode"": ""full"", ""g"": 0.05, ""timeout"": 2.0}"
+r0165,scan,scan_cfg11,nmap_connect,nmap,DROP,192.168.56.36,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0166,knock,knock_cfg35,knock,scapy,DROP,192.168.56.50,1,35.0,3.0,2.0,0.5,0.0,,tcp,
+r0167,scan,scan_cfg12,nmap_connect,nmap,REJECT,192.168.56.78,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0168,scan,scan_cfg22,nmap_slow,nmap,REJECT,192.168.56.61,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 5.0, ""n_ports"": 14}"
+r0169,benign,benign_cfg30,multi_service,client_app,DROP,192.168.56.70,1,,,,,,,,"{""ports"": [3000, 8443, 443, 8080], ""think"": 2.0}"
+r0170,benign,benign_cfg37,health_check,client_app,REJECT,192.168.56.26,1,,,,,,,,"{""ports"": [22, 8080, 6379, 80, 5201], ""mode"": ""synonly"", ""g"": 0.05, ""timeout"": 1.0}"
+r0171,scan,scan_cfg16,nmap_top,nmap,DROP,192.168.56.24,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0172,knock,knock_cfg29,knock,knock_client,REJECT,192.168.56.74,1,29.0,8.0,0.05,0.5,0.0,,mixed,
+r0173,scan,scan_cfg24,nmap_slow,nmap,REJECT,192.168.56.59,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 1.0, ""n_ports"": 28}"
+r0174,knock,knock_cfg31,knock,scapy,REJECT,192.168.56.78,0,31.0,6.0,1.0,0.0,0.0,,mixed,
+r0175,scan,scan_cfg20,nmap_slow,nmap,REJECT,192.168.56.35,1,,,,,,,,"{""mode"": ""T2"", ""delay"": 0.4, ""n_ports"": 23}"
+r0176,benign,benign_cfg35,health_check,client_app,REJECT,192.168.56.31,1,,,,,,,,"{""ports"": [8443, 111, 5432, 8000, 25, 22], ""mode"": ""full"", ""g"": 0.5, ""timeout"": 1.0}"
+r0177,knock,knock_cfg33,knock,knock_client,DROP,192.168.56.29,1,33.0,5.0,5.0,0.2,1.0,after,tcp,
+r0178,scan,scan_cfg48,custom_slow,python_script,DROP,192.168.56.46,1,,,,,,,,"{""n_ports"": 8, ""delay"": 0.05, ""jitter"": 0.0, ""order"": ""sorted""}"
+r0179,scan,scan_cfg45,custom_slow,python_script,DROP,192.168.56.57,1,,,,,,,,"{""n_ports"": 5, ""delay"": 0.05, ""jitter"": 0.0, ""order"": ""sorted""}"
+r0180,scan,scan_cfg17,nmap_top,nmap,DROP,192.168.56.69,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 20}"
+r0181,knock,knock_cfg02,knock,hping3,DROP,192.168.56.41,0,2.0,8.0,0.5,0.0,0.0,,tcp,
+r0182,knock,knock_cfg30,knock,nc,REJECT,192.168.56.67,1,30.0,3.0,0.2,0.0,1.0,before,tcp,
+r0183,benign,benign_cfg44,retry_single,client_app,DROP,192.168.56.28,1,,,,,,,,"{""port"": 5432, ""n"": 3, ""sched"": ""fixed"", ""base"": 2.0}"
+r0184,benign,benign_cfg33,multi_service,client_app,DROP,192.168.56.46,1,,,,,,,,"{""ports"": [22, 8080, 5201, 80, 3000], ""think"": 1.0}"
+r0185,scan,scan_cfg10,nmap_connect,nmap,DROP,192.168.56.53,0,,,,,,,,"{""timing"": ""T4"", ""n_ports"": 100}"
+r0186,benign,benign_cfg40,health_check,client_app,DROP,192.168.56.21,1,,,,,,,,"{""ports"": [22, 25, 80, 6379, 9090], ""mode"": ""synonly"", ""g"": 0.05, ""timeout"": 1.0}"
+r0187,benign,benign_cfg22,icmp_ping,client_app,DROP,192.168.56.30,0,,,,,,,,"{""interval"": 0.01}"
+r0188,benign,benign_cfg14,web_api,client_app,DROP,192.168.56.74,0,,,,,,,,"{""mean_gap"": 0.2, ""port"": 443}"
+r0189,knock,knock_cfg06,knock,knock_client,REJECT,192.168.56.53,1,6.0,7.0,2.0,0.5,0.0,,tcp,
+r0190,knock,knock_cfg07,knock,scapy,DROP,192.168.56.42,0,7.0,6.0,0.05,0.2,0.0,,tcp,
+r0191,benign,benign_cfg08,web_browse,client_app,REJECT,192.168.56.66,0,,,,,,,,"{""nmin"": 2, ""nmax"": 8, ""think"": 4.0, ""scale"": 0.3, ""port"": ""80""}"
+r0192,scan,scan_cfg17,nmap_top,nmap,DROP,192.168.56.38,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 20}"
+r0193,scan,scan_cfg08,nmap_connect,nmap,REJECT,192.168.56.62,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0194,benign,benign_cfg30,multi_service,client_app,DROP,192.168.56.45,1,,,,,,,,"{""ports"": [3000, 8443, 443, 8080], ""think"": 2.0}"
+r0195,knock,knock_cfg03,knock,hping3,DROP,192.168.56.22,0,3.0,7.0,0.05,0.0,0.0,,tcp,
+r0196,scan,scan_cfg16,nmap_top,nmap,REJECT,192.168.56.37,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0197,knock,knock_cfg05,knock,nc,DROP,192.168.56.78,0,5.0,3.0,2.0,0.0,0.0,,tcp,
+r0198,scan,scan_cfg13,nmap_top,nmap,REJECT,192.168.56.76,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0199,scan,scan_cfg41,hping3_sweep,hping3,REJECT,192.168.56.23,0,,,,,,,,"{""start"": 400, ""count"": 47, ""interval"": 0.1}"
+r0200,scan,scan_cfg07,nmap_syn_fast,nmap,REJECT,192.168.56.56,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0201,knock,knock_cfg11,knock,hping3,DROP,192.168.56.36,0,11.0,7.0,0.5,0.0,0.0,,tcp,
+r0202,scan,scan_cfg49,custom_slow,python_script,REJECT,192.168.56.64,1,,,,,,,,"{""n_ports"": 4, ""delay"": 1.0, ""jitter"": 0.2, ""order"": ""random""}"
+r0203,knock,knock_cfg12,knock,nc,REJECT,192.168.56.61,0,12.0,7.0,2.0,0.2,0.0,,tcp,
+r0204,scan,scan_cfg25,nmap_slow,nmap,REJECT,192.168.56.53,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 5.0, ""n_ports"": 21}"
+r0205,knock,knock_cfg25,knock,hping3,DROP,192.168.56.63,0,25.0,7.0,0.2,0.2,0.0,,tcp,
+r0206,knock,knock_cfg25,knock,knock_client,REJECT,192.168.56.40,0,25.0,7.0,0.5,0.2,0.0,,tcp,
+r0207,benign,benign_cfg35,health_check,client_app,DROP,192.168.56.32,1,,,,,,,,"{""ports"": [8443, 111, 5432, 8000, 25, 22], ""mode"": ""full"", ""g"": 0.5, ""timeout"": 1.0}"
+r0208,benign,benign_cfg40,health_check,client_app,DROP,192.168.56.73,1,,,,,,,,"{""ports"": [22, 25, 80, 6379, 9090], ""mode"": ""synonly"", ""g"": 0.05, ""timeout"": 1.0}"
+r0209,scan,scan_cfg38,hping3_sweep,hping3,DROP,192.168.56.51,0,,,,,,,,"{""start"": 20, ""count"": 44, ""interval"": 1.0}"
+r0210,knock,knock_cfg08,knock,scapy,REJECT,192.168.56.29,1,8.0,3.0,5.0,0.2,2.0,between,tcp,
+r0211,scan,scan_cfg10,nmap_connect,nmap,REJECT,192.168.56.40,0,,,,,,,,"{""timing"": ""T4"", ""n_ports"": 100}"
+r0212,scan,scan_cfg42,nmap_fewports,nmap,REJECT,192.168.56.78,1,,,,,,,,"{""n_ports"": 8}"
+r0213,scan,scan_cfg14,nmap_top,nmap,REJECT,192.168.56.67,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 20}"
+r0214,benign,benign_cfg39,health_check,client_app,REJECT,192.168.56.37,1,,,,,,,,"{""ports"": [5201, 8443, 80, 8000, 8080, 9090, 111], ""mode"": ""full"", ""g"": 0.1, ""timeout"": 1.0}"
+r0215,knock,knock_cfg20,knock,hping3,DROP,192.168.56.51,1,20.0,5.0,0.5,0.2,1.0,after,tcp,
+r0216,scan,scan_cfg27,nmap_udp,nmap,REJECT,192.168.56.36,0,,,,,,,,"{""n_ports"": 100}"
+r0217,benign,benign_cfg23,icmp_ping,client_app,DROP,192.168.56.72,0,,,,,,,,"{""interval"": 0.2}"
+r0218,knock,knock_cfg10,knock,knock_client,REJECT,192.168.56.57,1,10.0,5.0,2.0,0.2,1.0,after,udp,
+r0219,knock,knock_cfg01,knock,nc,REJECT,192.168.56.51,0,1.0,3.0,5.0,0.2,0.0,,mixed,
+r0220,benign,benign_cfg44,retry_single,client_app,DROP,192.168.56.24,1,,,,,,,,"{""port"": 5432, ""n"": 3, ""sched"": ""fixed"", ""base"": 2.0}"
+r0221,scan,scan_cfg34,masscan,masscan,DROP,192.168.56.57,0,,,,,,,,"{""rate"": 2000.0, ""n_ports"": 1000}"
+r0222,knock,knock_cfg29,knock,knock_client,DROP,192.168.56.38,0,29.0,8.0,0.5,0.2,0.0,,tcp,
+r0223,scan,scan_cfg28,nmap_udp,nmap,DROP,192.168.56.76,0,,,,,,,,"{""n_ports"": 50}"
+r0224,knock,knock_cfg05,knock,nc,REJECT,192.168.56.44,0,5.0,3.0,0.5,0.0,0.0,,mixed,
+r0225,knock,knock_cfg23,knock,hping3,REJECT,192.168.56.69,0,23.0,6.0,1.0,0.0,0.0,,udp,
+r0226,benign,benign_cfg10,web_browse,client_app,REJECT,192.168.56.77,0,,,,,,,,"{""nmin"": 1, ""nmax"": 5, ""think"": 4.0, ""scale"": 0.3, ""port"": ""80""}"
+r0227,scan,scan_cfg14,nmap_top,nmap,DROP,192.168.56.30,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 20}"
+r0228,knock,knock_cfg32,knock,scapy,REJECT,192.168.56.32,1,32.0,4.0,1.0,0.5,3.0,after,tcp,
+r0229,scan,scan_cfg00,nmap_syn_fast,nmap,DROP,192.168.56.60,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 100}"
+r0230,benign,benign_cfg02,web_browse,client_app,DROP,192.168.56.48,0,,,,,,,,"{""nmin"": 1, ""nmax"": 4, ""think"": 0.5, ""scale"": 1.0, ""port"": ""80""}"
+r0231,knock,knock_cfg36,knock,scapy,DROP,192.168.56.53,0,36.0,4.0,0.5,0.2,0.0,,udp,
+r0232,knock,knock_cfg39,knock,knock_client,DROP,192.168.56.51,0,39.0,8.0,5.0,0.0,0.0,,tcp,
+r0233,benign,benign_cfg06,web_browse,client_app,REJECT,192.168.56.45,0,,,,,,,,"{""nmin"": 1, ""nmax"": 7, ""think"": 2.0, ""scale"": 3.0, ""port"": ""mixed""}"
+r0234,benign,benign_cfg46,retry_single,client_app,REJECT,192.168.56.66,1,,,,,,,,"{""port"": 8443, ""n"": 6, ""sched"": ""fixed"", ""base"": 2.0}"
+r0235,knock,knock_cfg49,knock,hping3,REJECT,192.168.56.54,1,49.0,7.0,0.5,0.2,2.0,before,tcp,
+r0236,scan,scan_cfg12,nmap_connect,nmap,REJECT,192.168.56.56,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0237,scan,scan_cfg07,nmap_syn_fast,nmap,DROP,192.168.56.37,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0238,scan,scan_cfg42,nmap_fewports,nmap,DROP,192.168.56.74,1,,,,,,,,"{""n_ports"": 8}"
+r0239,benign,benign_cfg14,web_api,client_app,DROP,192.168.56.22,0,,,,,,,,"{""mean_gap"": 0.2, ""port"": 443}"
+r0240,benign,benign_cfg41,health_check,client_app,REJECT,192.168.56.50,1,,,,,,,,"{""ports"": [443, 9090, 5432, 6379, 25], ""mode"": ""full"", ""g"": 1.0, ""timeout"": 2.0}"
+r0241,knock,knock_cfg34,knock,hping3,REJECT,192.168.56.29,1,34.0,3.0,0.05,0.2,2.0,between,tcp,
+r0242,scan,scan_cfg05,nmap_syn_fast,nmap,DROP,192.168.56.42,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 1000}"
+r0243,scan,scan_cfg24,nmap_slow,nmap,REJECT,192.168.56.50,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 1.0, ""n_ports"": 28}"
+r0244,knock,knock_cfg08,knock,scapy,REJECT,192.168.56.57,1,8.0,3.0,2.0,0.2,1.0,between,tcp,
+r0245,knock,knock_cfg31,knock,scapy,REJECT,192.168.56.24,0,31.0,6.0,1.0,0.2,0.0,,udp,
+r0246,benign,benign_cfg13,web_api,client_app,REJECT,192.168.56.39,0,,,,,,,,"{""mean_gap"": 1.0, ""port"": 443}"
+r0247,benign,benign_cfg10,web_browse,client_app,DROP,192.168.56.57,0,,,,,,,,"{""nmin"": 1, ""nmax"": 5, ""think"": 4.0, ""scale"": 0.3, ""port"": ""80""}"
+r0248,benign,benign_cfg31,multi_service,client_app,REJECT,192.168.56.78,1,,,,,,,,"{""ports"": [22, 443], ""think"": 1.0}"
+r0249,scan,scan_cfg29,nmap_stealth,nmap,DROP,192.168.56.80,0,,,,,,,,"{""flag"": ""FIN"", ""n_ports"": 100}"
+r0250,knock,knock_cfg17,knock,hping3,REJECT,192.168.56.68,0,17.0,8.0,0.2,0.0,0.0,,mixed,
+r0251,knock,knock_cfg04,knock,knock_client,REJECT,192.168.56.62,0,4.0,5.0,0.2,0.2,0.0,,tcp,
+r0252,scan,scan_cfg38,hping3_sweep,hping3,DROP,192.168.56.70,0,,,,,,,,"{""start"": 20, ""count"": 46, ""interval"": 1.0}"
+r0253,benign,benign_cfg37,health_check,client_app,DROP,192.168.56.31,1,,,,,,,,"{""ports"": [22, 8080, 6379, 80, 5201], ""mode"": ""synonly"", ""g"": 0.05, ""timeout"": 1.0}"
+r0254,scan,scan_cfg44,nmap_fewports,nmap,DROP,192.168.56.29,1,,,,,,,,"{""n_ports"": 7}"
+r0255,benign,benign_cfg19,bulk_iperf,client_app,REJECT,192.168.56.48,0,,,,,,,,"{""streams"": 1}"
+r0256,benign,benign_cfg31,multi_service,client_app,DROP,192.168.56.37,1,,,,,,,,"{""ports"": [22, 443], ""think"": 1.0}"
+r0257,scan,scan_cfg13,nmap_top,nmap,REJECT,192.168.56.48,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0258,benign,benign_cfg09,web_browse,client_app,REJECT,192.168.56.60,0,,,,,,,,"{""nmin"": 1, ""nmax"": 6, ""think"": 0.5, ""scale"": 0.3, ""port"": ""443""}"
+r0259,scan,scan_cfg02,nmap_syn_fast,nmap,REJECT,192.168.56.66,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 100}"
+r0260,knock,knock_cfg19,knock,nc,DROP,192.168.56.67,0,19.0,6.0,0.2,0.2,0.0,,mixed,
+r0261,scan,scan_cfg41,hping3_sweep,hping3,REJECT,192.168.56.56,0,,,,,,,,"{""start"": 400, ""count"": 26, ""interval"": 0.1}"
+r0262,scan,scan_cfg12,nmap_connect,nmap,DROP,192.168.56.73,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0263,knock,knock_cfg28,knock,hping3,REJECT,192.168.56.22,0,28.0,3.0,0.05,0.0,0.0,,tcp,
+r0264,knock,knock_cfg46,knock,hping3,REJECT,192.168.56.46,0,46.0,3.0,0.2,0.2,0.0,,udp,
+r0265,knock,knock_cfg27,knock,knock_client,REJECT,192.168.56.29,1,27.0,8.0,1.0,0.0,2.0,after,tcp,
+r0266,scan,scan_cfg44,nmap_fewports,nmap,DROP,192.168.56.34,1,,,,,,,,"{""n_ports"": 7}"
+r0267,scan,scan_cfg39,hping3_sweep,hping3,DROP,192.168.56.73,0,,,,,,,,"{""start"": 75, ""count"": 17, ""interval"": 0.5}"
+r0268,knock,knock_cfg10,knock,hping3,REJECT,192.168.56.25,0,10.0,5.0,1.0,0.2,0.0,,tcp,
+r0269,benign,benign_cfg21,icmp_ping,client_app,REJECT,192.168.56.50,0,,,,,,,,"{""interval"": 0.01}"
+r0270,scan,scan_cfg37,hping3_sweep,hping3,DROP,192.168.56.48,0,,,,,,,,"{""start"": 1, ""count"": 41, ""interval"": 1.0}"
+r0271,scan,scan_cfg13,nmap_top,nmap,DROP,192.168.56.66,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0272,benign,benign_cfg28,multi_service,client_app,REJECT,192.168.56.28,1,,,,,,,,"{""ports"": [8443, 80, 3000, 8080], ""think"": 2.0}"
+r0273,benign,benign_cfg33,multi_service,client_app,REJECT,192.168.56.21,1,,,,,,,,"{""ports"": [22, 8080, 5201, 80, 3000], ""think"": 1.0}"
+r0274,scan,scan_cfg09,nmap_connect,nmap,REJECT,192.168.56.59,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0275,knock,knock_cfg15,knock,hping3,DROP,192.168.56.59,0,15.0,6.0,5.0,0.0,0.0,,tcp,
+r0276,scan,scan_cfg49,custom_slow,python_script,DROP,192.168.56.67,1,,,,,,,,"{""n_ports"": 4, ""delay"": 1.0, ""jitter"": 0.2, ""order"": ""random""}"
+r0277,scan,scan_cfg09,nmap_connect,nmap,REJECT,192.168.56.63,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0278,benign,benign_cfg42,health_check,client_app,DROP,192.168.56.33,1,,,,,,,,"{""ports"": [22, 25, 80, 111, 3306, 5432, 6379, 8000, 8443], ""mode"": ""full"", ""g"": 0.05, ""timeout"": 1.0}"
+r0279,scan,scan_cfg04,nmap_syn_fast,nmap,DROP,192.168.56.22,0,,,,,,,,"{""timing"": ""T4"", ""n_ports"": 1000}"
+r0280,knock,knock_cfg45,knock,hping3,REJECT,192.168.56.63,1,45.0,6.0,2.0,0.5,0.0,,tcp,
+r0281,knock,knock_cfg02,knock,nc,REJECT,192.168.56.55,1,2.0,8.0,0.05,0.5,2.0,after,udp,
+r0282,benign,benign_cfg33,multi_service,client_app,REJECT,192.168.56.71,1,,,,,,,,"{""ports"": [22, 8080, 5201, 80, 3000], ""think"": 1.0}"
+r0283,scan,scan_cfg08,nmap_connect,nmap,REJECT,192.168.56.45,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0284,scan,scan_cfg35,masscan,masscan,DROP,192.168.56.44,0,,,,,,,,"{""rate"": 5000.0, ""n_ports"": 100}"
+r0285,scan,scan_cfg15,nmap_top,nmap,DROP,192.168.56.39,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 100}"
+r0286,benign,benign_cfg13,web_api,client_app,DROP,192.168.56.75,0,,,,,,,,"{""mean_gap"": 1.0, ""port"": 443}"
+r0287,knock,knock_cfg34,knock,scapy,REJECT,192.168.56.66,0,34.0,3.0,2.0,0.2,0.0,,tcp,
+r0288,scan,scan_cfg04,nmap_syn_fast,nmap,REJECT,192.168.56.36,0,,,,,,,,"{""timing"": ""T4"", ""n_ports"": 1000}"
+r0289,knock,knock_cfg36,knock,scapy,REJECT,192.168.56.76,0,36.0,4.0,5.0,0.0,0.0,,tcp,
+r0290,knock,knock_cfg31,knock,nc,DROP,192.168.56.26,0,31.0,6.0,0.2,0.2,0.0,,tcp,
+r0291,knock,knock_cfg47,knock,hping3,DROP,192.168.56.33,1,47.0,3.0,2.0,0.5,0.0,,tcp,
+r0292,knock,knock_cfg40,knock,hping3,REJECT,192.168.56.71,1,40.0,5.0,1.0,0.5,0.0,,tcp,
+r0293,benign,benign_cfg09,web_browse,client_app,REJECT,192.168.56.44,0,,,,,,,,"{""nmin"": 1, ""nmax"": 6, ""think"": 0.5, ""scale"": 0.3, ""port"": ""443""}"
+r0294,scan,scan_cfg28,nmap_udp,nmap,DROP,192.168.56.65,0,,,,,,,,"{""n_ports"": 50}"
+r0295,benign,benign_cfg17,bulk_iperf,client_app,REJECT,192.168.56.75,0,,,,,,,,"{""streams"": 3}"
+r0296,knock,knock_cfg11,knock,knock_client,DROP,192.168.56.59,0,11.0,7.0,1.0,0.0,0.0,,tcp,
+r0297,knock,knock_cfg22,knock,knock_client,REJECT,192.168.56.56,0,22.0,8.0,1.0,0.0,0.0,,tcp,
+r0298,benign,benign_cfg33,multi_service,client_app,REJECT,192.168.56.50,1,,,,,,,,"{""ports"": [22, 8080, 5201, 80, 3000], ""think"": 1.0}"
+r0299,scan,scan_cfg01,nmap_syn_fast,nmap,REJECT,192.168.56.71,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 1000}"
+r0300,benign,benign_cfg38,health_check,client_app,REJECT,192.168.56.46,1,,,,,,,,"{""ports"": [22, 80, 111, 443, 3306, 5432, 8000, 8080, 8443, 9090], ""mode"": ""full"", ""g"": 1.0, ""timeout"": 1.0}"
+r0301,scan,scan_cfg07,nmap_syn_fast,nmap,REJECT,192.168.56.44,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0302,benign,benign_cfg43,retry_single,client_app,DROP,192.168.56.33,1,,,,,,,,"{""port"": 5432, ""n"": 5, ""sched"": ""backoff"", ""base"": 3.0}"
+r0303,benign,benign_cfg17,bulk_iperf,client_app,REJECT,192.168.56.69,0,,,,,,,,"{""streams"": 3}"
+r0304,knock,knock_cfg10,knock,hping3,DROP,192.168.56.28,1,10.0,5.0,0.05,0.5,0.0,,tcp,
+r0305,knock,knock_cfg11,knock,scapy,REJECT,192.168.56.26,0,11.0,7.0,5.0,0.2,0.0,,tcp,
+r0306,scan,scan_cfg32,masscan,masscan,DROP,192.168.56.24,0,,,,,,,,"{""rate"": 2000.0, ""n_ports"": 100}"
+r0307,scan,scan_cfg35,masscan,masscan,DROP,192.168.56.60,0,,,,,,,,"{""rate"": 5000.0, ""n_ports"": 100}"
+r0308,benign,benign_cfg19,bulk_iperf,client_app,DROP,192.168.56.41,0,,,,,,,,"{""streams"": 1}"
+r0309,scan,scan_cfg46,custom_slow,python_script,REJECT,192.168.56.56,1,,,,,,,,"{""n_ports"": 6, ""delay"": 0.2, ""jitter"": 0.2, ""order"": ""random""}"
+r0310,benign,benign_cfg05,web_browse,client_app,REJECT,192.168.56.60,0,,,,,,,,"{""nmin"": 3, ""nmax"": 8, ""think"": 0.5, ""scale"": 3.0, ""port"": ""443""}"
+r0311,scan,scan_cfg06,nmap_syn_fast,nmap,REJECT,192.168.56.23,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 100}"
+r0312,benign,benign_cfg08,web_browse,client_app,REJECT,192.168.56.35,0,,,,,,,,"{""nmin"": 2, ""nmax"": 8, ""think"": 4.0, ""scale"": 0.3, ""port"": ""80""}"
+r0313,scan,scan_cfg20,nmap_slow,nmap,REJECT,192.168.56.24,1,,,,,,,,"{""mode"": ""T2"", ""delay"": 0.4, ""n_ports"": 23}"
+r0314,knock,knock_cfg09,knock,knock_client,DROP,192.168.56.24,0,9.0,6.0,1.0,0.2,0.0,,tcp,
+r0315,knock,knock_cfg49,knock,nc,DROP,192.168.56.72,0,49.0,7.0,0.2,0.0,0.0,,tcp,
+r0316,knock,knock_cfg47,knock,knock_client,REJECT,192.168.56.22,1,47.0,3.0,0.2,0.5,0.0,,tcp,
+r0317,scan,scan_cfg26,nmap_udp,nmap,REJECT,192.168.56.34,0,,,,,,,,"{""n_ports"": 20}"
+r0318,benign,benign_cfg44,retry_single,client_app,DROP,192.168.56.55,1,,,,,,,,"{""port"": 5432, ""n"": 3, ""sched"": ""fixed"", ""base"": 2.0}"
+r0319,knock,knock_cfg37,knock,nc,REJECT,192.168.56.52,0,37.0,7.0,0.05,0.0,0.0,,udp,
+r0320,scan,scan_cfg07,nmap_syn_fast,nmap,DROP,192.168.56.61,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0321,scan,scan_cfg35,masscan,masscan,REJECT,192.168.56.40,0,,,,,,,,"{""rate"": 5000.0, ""n_ports"": 100}"
+r0322,scan,scan_cfg18,nmap_top,nmap,REJECT,192.168.56.44,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 20}"
+r0323,benign,benign_cfg18,bulk_iperf,client_app,DROP,192.168.56.74,0,,,,,,,,"{""streams"": 2}"
+r0324,knock,knock_cfg20,knock,knock_client,DROP,192.168.56.68,0,20.0,5.0,5.0,0.0,0.0,,tcp,
+r0325,knock,knock_cfg20,knock,hping3,REJECT,192.168.56.37,1,20.0,5.0,5.0,0.5,0.0,,tcp,
+r0326,scan,scan_cfg20,nmap_slow,nmap,DROP,192.168.56.35,1,,,,,,,,"{""mode"": ""T2"", ""delay"": 0.4, ""n_ports"": 23}"
+r0327,scan,scan_cfg40,hping3_sweep,hping3,REJECT,192.168.56.52,0,,,,,,,,"{""start"": 1000, ""count"": 15, ""interval"": 1.0}"
+r0328,scan,scan_cfg00,nmap_syn_fast,nmap,REJECT,192.168.56.65,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 100}"
+r0329,knock,knock_cfg48,knock,knock_client,REJECT,192.168.56.75,1,48.0,8.0,0.5,0.5,3.0,before,tcp,
+r0330,scan,scan_cfg00,nmap_syn_fast,nmap,DROP,192.168.56.79,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 100}"
+r0331,scan,scan_cfg15,nmap_top,nmap,DROP,192.168.56.42,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 100}"
+r0332,benign,benign_cfg11,web_api,client_app,DROP,192.168.56.42,0,,,,,,,,"{""mean_gap"": 0.05, ""port"": 443}"
+r0333,benign,benign_cfg17,bulk_iperf,client_app,DROP,192.168.56.23,0,,,,,,,,"{""streams"": 3}"
+r0334,scan,scan_cfg36,masscan,masscan,REJECT,192.168.56.38,0,,,,,,,,"{""rate"": 1000.0, ""n_ports"": 1000}"
+r0335,benign,benign_cfg46,retry_single,client_app,DROP,192.168.56.63,1,,,,,,,,"{""port"": 8443, ""n"": 6, ""sched"": ""fixed"", ""base"": 2.0}"
+r0336,knock,knock_cfg16,knock,nc,REJECT,192.168.56.29,1,16.0,5.0,5.0,0.5,0.0,,tcp,
+r0337,benign,benign_cfg32,multi_service,client_app,REJECT,192.168.56.72,1,,,,,,,,"{""ports"": [22, 3000, 8443, 8080, 80], ""think"": 0.3}"
+r0338,knock,knock_cfg40,knock,knock_client,REJECT,192.168.56.42,0,40.0,5.0,1.0,0.2,0.0,,tcp,
+r0339,knock,knock_cfg06,knock,knock_client,DROP,192.168.56.70,1,6.0,7.0,2.0,0.2,1.0,before,tcp,
+r0340,knock,knock_cfg18,knock,scapy,DROP,192.168.56.77,1,18.0,5.0,5.0,0.5,0.0,,tcp,
+r0341,benign,benign_cfg02,web_browse,client_app,REJECT,192.168.56.28,0,,,,,,,,"{""nmin"": 1, ""nmax"": 4, ""think"": 0.5, ""scale"": 1.0, ""port"": ""80""}"
+r0342,benign,benign_cfg04,web_browse,client_app,DROP,192.168.56.33,0,,,,,,,,"{""nmin"": 1, ""nmax"": 6, ""think"": 2.0, ""scale"": 1.0, ""port"": ""mixed""}"
+r0343,scan,scan_cfg46,custom_slow,python_script,REJECT,192.168.56.46,1,,,,,,,,"{""n_ports"": 6, ""delay"": 0.2, ""jitter"": 0.2, ""order"": ""random""}"
+r0344,benign,benign_cfg23,icmp_ping,client_app,REJECT,192.168.56.68,0,,,,,,,,"{""interval"": 0.2}"
+r0345,knock,knock_cfg22,knock,hping3,DROP,192.168.56.71,1,22.0,8.0,0.2,0.0,2.0,between,tcp,
+r0346,scan,scan_cfg33,masscan,masscan,DROP,192.168.56.54,0,,,,,,,,"{""rate"": 10000.0, ""n_ports"": 1000}"
+r0347,knock,knock_cfg48,knock,nc,REJECT,192.168.56.29,1,48.0,8.0,0.2,0.0,3.0,before,udp,
+r0348,scan,scan_cfg27,nmap_udp,nmap,REJECT,192.168.56.23,0,,,,,,,,"{""n_ports"": 100}"
+r0349,benign,benign_cfg45,retry_single,client_app,DROP,192.168.56.40,1,,,,,,,,"{""port"": 8443, ""n"": 7, ""sched"": ""fixed"", ""base"": 2.0}"
+r0350,knock,knock_cfg44,knock,hping3,REJECT,192.168.56.52,0,44.0,6.0,1.0,0.2,0.0,,tcp,
+r0351,benign,benign_cfg25,icmp_ping,client_app,REJECT,192.168.56.28,0,,,,,,,,"{""interval"": 0.5}"
+r0352,knock,knock_cfg28,knock,hping3,REJECT,192.168.56.59,1,28.0,3.0,0.5,0.5,0.0,,tcp,
+r0353,scan,scan_cfg30,nmap_stealth,nmap,DROP,192.168.56.57,0,,,,,,,,"{""flag"": ""NULL"", ""n_ports"": 100}"
+r0354,benign,benign_cfg31,multi_service,client_app,REJECT,192.168.56.66,1,,,,,,,,"{""ports"": [22, 443], ""think"": 1.0}"
+r0355,knock,knock_cfg22,knock,knock_client,DROP,192.168.56.25,1,22.0,8.0,1.0,0.0,1.0,before,tcp,
+r0356,benign,benign_cfg21,icmp_ping,client_app,DROP,192.168.56.70,0,,,,,,,,"{""interval"": 0.01}"
+r0357,scan,scan_cfg00,nmap_syn_fast,nmap,REJECT,192.168.56.25,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 100}"
+r0358,benign,benign_cfg29,multi_service,client_app,DROP,192.168.56.46,1,,,,,,,,"{""ports"": [443, 3000], ""think"": 0.3}"
+r0359,scan,scan_cfg47,custom_slow,python_script,REJECT,192.168.56.34,1,,,,,,,,"{""n_ports"": 5, ""delay"": 0.5, ""jitter"": 0.2, ""order"": ""random""}"
+r0360,scan,scan_cfg04,nmap_syn_fast,nmap,REJECT,192.168.56.79,0,,,,,,,,"{""timing"": ""T4"", ""n_ports"": 1000}"
+r0361,benign,benign_cfg28,multi_service,client_app,REJECT,192.168.56.71,1,,,,,,,,"{""ports"": [8443, 80, 3000, 8080], ""think"": 2.0}"
+r0362,benign,benign_cfg03,web_browse,client_app,DROP,192.168.56.30,0,,,,,,,,"{""nmin"": 1, ""nmax"": 8, ""think"": 1.0, ""scale"": 3.0, ""port"": ""80""}"
+r0363,knock,knock_cfg02,knock,knock_client,REJECT,192.168.56.61,0,2.0,8.0,0.2,0.0,0.0,,tcp,
+r0364,benign,benign_cfg19,bulk_iperf,client_app,REJECT,192.168.56.73,0,,,,,,,,"{""streams"": 1}"
+r0365,benign,benign_cfg02,web_browse,client_app,DROP,192.168.56.68,0,,,,,,,,"{""nmin"": 1, ""nmax"": 4, ""think"": 0.5, ""scale"": 1.0, ""port"": ""80""}"
+r0366,knock,knock_cfg18,knock,scapy,DROP,192.168.56.77,1,18.0,5.0,0.5,0.5,0.0,,tcp,
+r0367,knock,knock_cfg04,knock,hping3,REJECT,192.168.56.72,1,4.0,5.0,5.0,0.5,0.0,,udp,
+r0368,knock,knock_cfg07,knock,knock_client,DROP,192.168.56.76,1,7.0,6.0,1.0,0.2,2.0,before,tcp,
+r0369,knock,knock_cfg35,knock,knock_client,DROP,192.168.56.65,1,35.0,3.0,5.0,0.5,1.0,after,tcp,
+r0370,knock,knock_cfg26,knock,nc,REJECT,192.168.56.70,1,26.0,6.0,2.0,0.0,3.0,before,udp,
+r0371,scan,scan_cfg04,nmap_syn_fast,nmap,DROP,192.168.56.42,0,,,,,,,,"{""timing"": ""T4"", ""n_ports"": 1000}"
+r0372,scan,scan_cfg42,nmap_fewports,nmap,REJECT,192.168.56.27,1,,,,,,,,"{""n_ports"": 8}"
+r0373,knock,knock_cfg17,knock,nc,DROP,192.168.56.55,1,17.0,8.0,1.0,0.5,0.0,,mixed,
+r0374,knock,knock_cfg43,knock,scapy,REJECT,192.168.56.35,1,43.0,4.0,0.05,0.5,2.0,between,mixed,
+r0375,knock,knock_cfg28,knock,nc,DROP,192.168.56.59,1,28.0,3.0,0.05,0.2,2.0,before,mixed,
+r0376,scan,scan_cfg48,custom_slow,python_script,DROP,192.168.56.76,1,,,,,,,,"{""n_ports"": 8, ""delay"": 0.05, ""jitter"": 0.0, ""order"": ""sorted""}"
+r0377,scan,scan_cfg04,nmap_syn_fast,nmap,REJECT,192.168.56.37,0,,,,,,,,"{""timing"": ""T4"", ""n_ports"": 1000}"
+r0378,knock,knock_cfg42,knock,scapy,DROP,192.168.56.51,1,42.0,3.0,0.5,0.5,0.0,,tcp,
+r0379,benign,benign_cfg30,multi_service,client_app,DROP,192.168.56.72,1,,,,,,,,"{""ports"": [3000, 8443, 443, 8080], ""think"": 2.0}"
+r0380,scan,scan_cfg03,nmap_syn_fast,nmap,REJECT,192.168.56.77,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0381,knock,knock_cfg38,knock,hping3,DROP,192.168.56.78,1,38.0,7.0,2.0,0.5,3.0,between,udp,
+r0382,knock,knock_cfg33,knock,scapy,DROP,192.168.56.60,0,33.0,5.0,1.0,0.0,0.0,,tcp,
+r0383,scan,scan_cfg44,nmap_fewports,nmap,REJECT,192.168.56.51,1,,,,,,,,"{""n_ports"": 7}"
+r0384,scan,scan_cfg27,nmap_udp,nmap,REJECT,192.168.56.34,0,,,,,,,,"{""n_ports"": 100}"
+r0385,scan,scan_cfg26,nmap_udp,nmap,DROP,192.168.56.26,0,,,,,,,,"{""n_ports"": 20}"
+r0386,knock,knock_cfg41,knock,hping3,REJECT,192.168.56.65,0,41.0,8.0,0.05,0.2,0.0,,tcp,
+r0387,knock,knock_cfg03,knock,nc,DROP,192.168.56.24,0,3.0,7.0,0.05,0.2,0.0,,tcp,
+r0388,benign,benign_cfg06,web_browse,client_app,REJECT,192.168.56.31,0,,,,,,,,"{""nmin"": 1, ""nmax"": 7, ""think"": 2.0, ""scale"": 3.0, ""port"": ""mixed""}"
+r0389,knock,knock_cfg01,knock,scapy,REJECT,192.168.56.22,0,1.0,3.0,2.0,0.2,0.0,,mixed,
+r0390,benign,benign_cfg42,health_check,client_app,REJECT,192.168.56.79,1,,,,,,,,"{""ports"": [22, 25, 80, 111, 3306, 5432, 6379, 8000, 8443], ""mode"": ""full"", ""g"": 0.05, ""timeout"": 1.0}"
+r0391,knock,knock_cfg15,knock,scapy,DROP,192.168.56.36,0,15.0,6.0,2.0,0.0,0.0,,tcp,
+r0392,scan,scan_cfg09,nmap_connect,nmap,REJECT,192.168.56.74,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0393,benign,benign_cfg12,web_api,client_app,REJECT,192.168.56.77,0,,,,,,,,"{""mean_gap"": 0.05, ""port"": 443}"
+r0394,knock,knock_cfg26,knock,hping3,REJECT,192.168.56.73,0,26.0,6.0,5.0,0.0,0.0,,tcp,
+r0395,knock,knock_cfg15,knock,knock_client,DROP,192.168.56.55,0,15.0,6.0,0.5,0.0,0.0,,tcp,
+r0396,benign,benign_cfg05,web_browse,client_app,REJECT,192.168.56.77,0,,,,,,,,"{""nmin"": 3, ""nmax"": 8, ""think"": 0.5, ""scale"": 3.0, ""port"": ""443""}"
+r0397,scan,scan_cfg02,nmap_syn_fast,nmap,DROP,192.168.56.21,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 100}"
+r0398,benign,benign_cfg16,bulk_iperf,client_app,DROP,192.168.56.73,0,,,,,,,,"{""streams"": 2}"
+r0399,knock,knock_cfg24,knock,nc,DROP,192.168.56.59,1,24.0,3.0,2.0,0.0,1.0,before,tcp,
+r0400,knock,knock_cfg05,knock,scapy,REJECT,192.168.56.39,0,5.0,3.0,0.2,0.0,0.0,,tcp,
+r0401,scan,scan_cfg38,hping3_sweep,hping3,DROP,192.168.56.43,0,,,,,,,,"{""start"": 20, ""count"": 23, ""interval"": 1.0}"
+r0402,benign,benign_cfg11,web_api,client_app,REJECT,192.168.56.69,0,,,,,,,,"{""mean_gap"": 0.05, ""port"": 443}"
+r0403,benign,benign_cfg25,icmp_ping,client_app,DROP,192.168.56.30,0,,,,,,,,"{""interval"": 0.5}"
+r0404,knock,knock_cfg14,knock,knock_client,DROP,192.168.56.27,0,14.0,5.0,1.0,0.2,0.0,,udp,
+r0405,knock,knock_cfg48,knock,hping3,REJECT,192.168.56.44,0,48.0,8.0,0.5,0.2,0.0,,tcp,
+r0406,knock,knock_cfg21,knock,scapy,DROP,192.168.56.45,1,21.0,3.0,0.5,0.5,0.0,,tcp,
+r0407,knock,knock_cfg41,knock,nc,DROP,192.168.56.62,0,41.0,8.0,0.5,0.2,0.0,,mixed,
+r0408,scan,scan_cfg40,hping3_sweep,hping3,REJECT,192.168.56.77,0,,,,,,,,"{""start"": 1000, ""count"": 32, ""interval"": 1.0}"
+r0409,knock,knock_cfg23,knock,scapy,DROP,192.168.56.24,1,23.0,6.0,0.05,0.5,3.0,between,tcp,
+r0410,knock,knock_cfg17,knock,hping3,REJECT,192.168.56.58,0,17.0,8.0,0.2,0.0,0.0,,mixed,
+r0411,knock,knock_cfg07,knock,scapy,REJECT,192.168.56.69,1,7.0,6.0,0.05,0.5,3.0,between,tcp,
+r0412,scan,scan_cfg29,nmap_stealth,nmap,DROP,192.168.56.41,0,,,,,,,,"{""flag"": ""FIN"", ""n_ports"": 100}"
+r0413,benign,benign_cfg12,web_api,client_app,DROP,192.168.56.50,0,,,,,,,,"{""mean_gap"": 0.05, ""port"": 443}"
+r0414,benign,benign_cfg05,web_browse,client_app,DROP,192.168.56.38,0,,,,,,,,"{""nmin"": 3, ""nmax"": 8, ""think"": 0.5, ""scale"": 3.0, ""port"": ""443""}"
+r0415,scan,scan_cfg37,hping3_sweep,hping3,REJECT,192.168.56.45,0,,,,,,,,"{""start"": 1, ""count"": 30, ""interval"": 1.0}"
+r0416,knock,knock_cfg44,knock,knock_client,REJECT,192.168.56.28,0,44.0,6.0,1.0,0.0,0.0,,udp,
+r0417,benign,benign_cfg19,bulk_iperf,client_app,REJECT,192.168.56.62,0,,,,,,,,"{""streams"": 1}"
+r0418,knock,knock_cfg09,knock,hping3,DROP,192.168.56.47,1,9.0,6.0,2.0,0.5,1.0,between,mixed,
+r0419,knock,knock_cfg46,knock,hping3,DROP,192.168.56.50,1,46.0,3.0,0.5,0.5,3.0,after,mixed,
+r0420,benign,benign_cfg00,web_browse,client_app,REJECT,192.168.56.60,0,,,,,,,,"{""nmin"": 3, ""nmax"": 4, ""think"": 4.0, ""scale"": 1.0, ""port"": ""443""}"
+r0421,knock,knock_cfg30,knock,hping3,DROP,192.168.56.36,1,30.0,3.0,1.0,0.5,0.0,,mixed,
+r0422,benign,benign_cfg17,bulk_iperf,client_app,DROP,192.168.56.49,0,,,,,,,,"{""streams"": 3}"
+r0423,scan,scan_cfg13,nmap_top,nmap,DROP,192.168.56.57,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0424,benign,benign_cfg18,bulk_iperf,client_app,DROP,192.168.56.72,0,,,,,,,,"{""streams"": 2}"
+r0425,scan,scan_cfg19,nmap_slow,nmap,DROP,192.168.56.58,1,,,,,,,,"{""mode"": ""T1"", ""delay"": 15.0, ""n_ports"": 11}"
+r0426,benign,benign_cfg06,web_browse,client_app,DROP,192.168.56.42,0,,,,,,,,"{""nmin"": 1, ""nmax"": 7, ""think"": 2.0, ""scale"": 3.0, ""port"": ""mixed""}"
+r0427,scan,scan_cfg06,nmap_syn_fast,nmap,DROP,192.168.56.34,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 100}"
+r0428,scan,scan_cfg36,masscan,masscan,REJECT,192.168.56.55,0,,,,,,,,"{""rate"": 1000.0, ""n_ports"": 1000}"
+r0429,scan,scan_cfg19,nmap_slow,nmap,REJECT,192.168.56.33,1,,,,,,,,"{""mode"": ""T1"", ""delay"": 15.0, ""n_ports"": 11}"
+r0430,scan,scan_cfg28,nmap_udp,nmap,DROP,192.168.56.26,0,,,,,,,,"{""n_ports"": 50}"
+r0431,scan,scan_cfg08,nmap_connect,nmap,REJECT,192.168.56.59,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0432,benign,benign_cfg03,web_browse,client_app,REJECT,192.168.56.48,0,,,,,,,,"{""nmin"": 1, ""nmax"": 8, ""think"": 1.0, ""scale"": 3.0, ""port"": ""80""}"
+r0433,knock,knock_cfg05,knock,scapy,REJECT,192.168.56.48,1,5.0,3.0,0.5,0.5,0.0,,tcp,
+r0434,benign,benign_cfg41,health_check,client_app,DROP,192.168.56.79,1,,,,,,,,"{""ports"": [443, 9090, 5432, 6379, 25], ""mode"": ""full"", ""g"": 1.0, ""timeout"": 2.0}"
+r0435,benign,benign_cfg18,bulk_iperf,client_app,DROP,192.168.56.63,0,,,,,,,,"{""streams"": 2}"
+r0436,benign,benign_cfg28,multi_service,client_app,DROP,192.168.56.35,1,,,,,,,,"{""ports"": [8443, 80, 3000, 8080], ""think"": 2.0}"
+r0437,scan,scan_cfg19,nmap_slow,nmap,REJECT,192.168.56.28,1,,,,,,,,"{""mode"": ""T1"", ""delay"": 15.0, ""n_ports"": 11}"
+r0438,knock,knock_cfg32,knock,nc,DROP,192.168.56.55,1,32.0,4.0,1.0,0.2,2.0,between,tcp,
+r0439,benign,benign_cfg08,web_browse,client_app,DROP,192.168.56.74,0,,,,,,,,"{""nmin"": 2, ""nmax"": 8, ""think"": 4.0, ""scale"": 0.3, ""port"": ""80""}"
+r0440,scan,scan_cfg12,nmap_connect,nmap,REJECT,192.168.56.55,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0441,scan,scan_cfg29,nmap_stealth,nmap,DROP,192.168.56.70,0,,,,,,,,"{""flag"": ""FIN"", ""n_ports"": 100}"
+r0442,scan,scan_cfg11,nmap_connect,nmap,REJECT,192.168.56.37,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0443,benign,benign_cfg24,icmp_ping,client_app,REJECT,192.168.56.33,0,,,,,,,,"{""interval"": 0.5}"
+r0444,benign,benign_cfg42,health_check,client_app,DROP,192.168.56.59,1,,,,,,,,"{""ports"": [22, 25, 80, 111, 3306, 5432, 6379, 8000, 8443], ""mode"": ""full"", ""g"": 0.05, ""timeout"": 1.0}"
+r0445,scan,scan_cfg05,nmap_syn_fast,nmap,DROP,192.168.56.70,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 1000}"
+r0446,scan,scan_cfg01,nmap_syn_fast,nmap,DROP,192.168.56.53,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 1000}"
+r0447,scan,scan_cfg13,nmap_top,nmap,DROP,192.168.56.66,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0448,benign,benign_cfg18,bulk_iperf,client_app,REJECT,192.168.56.34,0,,,,,,,,"{""streams"": 2}"
+r0449,benign,benign_cfg01,web_browse,client_app,DROP,192.168.56.46,0,,,,,,,,"{""nmin"": 2, ""nmax"": 5, ""think"": 4.0, ""scale"": 0.3, ""port"": ""443""}"
+r0450,benign,benign_cfg45,retry_single,client_app,REJECT,192.168.56.59,1,,,,,,,,"{""port"": 8443, ""n"": 7, ""sched"": ""fixed"", ""base"": 2.0}"
+r0451,knock,knock_cfg03,knock,scapy,DROP,192.168.56.53,1,3.0,7.0,1.0,0.5,0.0,,udp,
+r0452,benign,benign_cfg34,health_check,client_app,REJECT,192.168.56.80,1,,,,,,,,"{""ports"": [80, 111, 3306, 5201, 5432, 6379, 8000, 8080, 9090], ""mode"": ""synonly"", ""g"": 0.1, ""timeout"": 1.0}"
+r0453,scan,scan_cfg29,nmap_stealth,nmap,DROP,192.168.56.41,0,,,,,,,,"{""flag"": ""FIN"", ""n_ports"": 100}"
+r0454,knock,knock_cfg24,knock,scapy,DROP,192.168.56.73,1,24.0,3.0,0.2,0.0,2.0,after,mixed,
+r0455,benign,benign_cfg03,web_browse,client_app,DROP,192.168.56.67,0,,,,,,,,"{""nmin"": 1, ""nmax"": 8, ""think"": 1.0, ""scale"": 3.0, ""port"": ""80""}"
+r0456,benign,benign_cfg21,icmp_ping,client_app,REJECT,192.168.56.66,0,,,,,,,,"{""interval"": 0.01}"
+r0457,scan,scan_cfg34,masscan,masscan,DROP,192.168.56.64,0,,,,,,,,"{""rate"": 2000.0, ""n_ports"": 1000}"
+r0458,scan,scan_cfg26,nmap_udp,nmap,REJECT,192.168.56.59,0,,,,,,,,"{""n_ports"": 20}"
+r0459,knock,knock_cfg32,knock,scapy,DROP,192.168.56.36,1,32.0,4.0,2.0,0.2,3.0,after,mixed,
+r0460,scan,scan_cfg31,nmap_stealth,nmap,REJECT,192.168.56.46,0,,,,,,,,"{""flag"": ""XMAS"", ""n_ports"": 1000}"
+r0461,knock,knock_cfg10,knock,hping3,REJECT,192.168.56.49,0,10.0,5.0,1.0,0.0,0.0,,tcp,
+r0462,benign,benign_cfg10,web_browse,client_app,DROP,192.168.56.34,0,,,,,,,,"{""nmin"": 1, ""nmax"": 5, ""think"": 4.0, ""scale"": 0.3, ""port"": ""80""}"
+r0463,benign,benign_cfg29,multi_service,client_app,REJECT,192.168.56.55,1,,,,,,,,"{""ports"": [443, 3000], ""think"": 0.3}"
+r0464,benign,benign_cfg09,web_browse,client_app,REJECT,192.168.56.24,0,,,,,,,,"{""nmin"": 1, ""nmax"": 6, ""think"": 0.5, ""scale"": 0.3, ""port"": ""443""}"
+r0465,knock,knock_cfg12,knock,scapy,REJECT,192.168.56.78,0,12.0,7.0,1.0,0.0,0.0,,mixed,
+r0466,knock,knock_cfg23,knock,hping3,REJECT,192.168.56.75,0,23.0,6.0,0.5,0.2,0.0,,udp,
+r0467,knock,knock_cfg03,knock,knock_client,REJECT,192.168.56.63,1,3.0,7.0,0.05,0.2,2.0,after,tcp,
+r0468,knock,knock_cfg35,knock,scapy,REJECT,192.168.56.25,0,35.0,3.0,1.0,0.2,0.0,,tcp,
+r0469,benign,benign_cfg04,web_browse,client_app,REJECT,192.168.56.61,0,,,,,,,,"{""nmin"": 1, ""nmax"": 6, ""think"": 2.0, ""scale"": 1.0, ""port"": ""mixed""}"
+r0470,knock,knock_cfg28,knock,nc,REJECT,192.168.56.80,1,28.0,3.0,2.0,0.0,3.0,before,tcp,
+r0471,scan,scan_cfg17,nmap_top,nmap,REJECT,192.168.56.77,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 20}"
+r0472,benign,benign_cfg48,retry_failover,client_app,DROP,192.168.56.28,1,,,,,,,,"{""base_port"": 5000, ""k"": 2, ""interval"": 2.0}"
+r0473,knock,knock_cfg19,knock,hping3,DROP,192.168.56.77,1,19.0,6.0,2.0,0.0,1.0,between,tcp,
+r0474,benign,benign_cfg48,retry_failover,client_app,REJECT,192.168.56.24,1,,,,,,,,"{""base_port"": 5000, ""k"": 2, ""interval"": 2.0}"
+r0475,benign,benign_cfg47,retry_single,client_app,REJECT,192.168.56.75,1,,,,,,,,"{""port"": 8443, ""n"": 5, ""sched"": ""fixed"", ""base"": 2.0}"
+r0476,knock,knock_cfg09,knock,nc,DROP,192.168.56.32,0,9.0,6.0,0.2,0.0,0.0,,tcp,
+r0477,knock,knock_cfg18,knock,nc,REJECT,192.168.56.51,0,18.0,5.0,1.0,0.0,0.0,,mixed,
+r0478,benign,benign_cfg20,bulk_iperf,client_app,DROP,192.168.56.74,0,,,,,,,,"{""streams"": 3}"
+r0479,knock,knock_cfg08,knock,scapy,REJECT,192.168.56.28,0,8.0,3.0,0.5,0.0,0.0,,tcp,
+r0480,scan,scan_cfg47,custom_slow,python_script,DROP,192.168.56.24,1,,,,,,,,"{""n_ports"": 5, ""delay"": 0.5, ""jitter"": 0.2, ""order"": ""random""}"
+r0481,scan,scan_cfg28,nmap_udp,nmap,DROP,192.168.56.29,0,,,,,,,,"{""n_ports"": 50}"
+r0482,knock,knock_cfg17,knock,knock_client,REJECT,192.168.56.21,1,17.0,8.0,0.2,0.5,0.0,,tcp,
+r0483,scan,scan_cfg40,hping3_sweep,hping3,REJECT,192.168.56.39,0,,,,,,,,"{""start"": 1000, ""count"": 28, ""interval"": 1.0}"
+r0484,benign,benign_cfg37,health_check,client_app,DROP,192.168.56.55,1,,,,,,,,"{""ports"": [22, 8080, 6379, 80, 5201], ""mode"": ""synonly"", ""g"": 0.05, ""timeout"": 1.0}"
+r0485,benign,benign_cfg43,retry_single,client_app,DROP,192.168.56.57,1,,,,,,,,"{""port"": 5432, ""n"": 5, ""sched"": ""backoff"", ""base"": 3.0}"
+r0486,benign,benign_cfg43,retry_single,client_app,DROP,192.168.56.54,1,,,,,,,,"{""port"": 5432, ""n"": 5, ""sched"": ""backoff"", ""base"": 3.0}"
+r0487,knock,knock_cfg45,knock,knock_client,REJECT,192.168.56.28,1,45.0,6.0,1.0,0.2,2.0,before,mixed,
+r0488,benign,benign_cfg27,multi_service,client_app,DROP,192.168.56.51,1,,,,,,,,"{""ports"": [8443, 80, 443, 3000], ""think"": 2.0}"
+r0489,benign,benign_cfg22,icmp_ping,client_app,DROP,192.168.56.22,0,,,,,,,,"{""interval"": 0.01}"
+r0490,benign,benign_cfg34,health_check,client_app,REJECT,192.168.56.69,1,,,,,,,,"{""ports"": [80, 111, 3306, 5201, 5432, 6379, 8000, 8080, 9090], ""mode"": ""synonly"", ""g"": 0.1, ""timeout"": 1.0}"
+r0491,benign,benign_cfg03,web_browse,client_app,DROP,192.168.56.31,0,,,,,,,,"{""nmin"": 1, ""nmax"": 8, ""think"": 1.0, ""scale"": 3.0, ""port"": ""80""}"
+r0492,knock,knock_cfg43,knock,nc,REJECT,192.168.56.80,1,43.0,4.0,5.0,0.2,3.0,after,udp,
+r0493,knock,knock_cfg16,knock,nc,REJECT,192.168.56.35,1,16.0,5.0,0.5,0.5,0.0,,tcp,
+r0494,scan,scan_cfg41,hping3_sweep,hping3,REJECT,192.168.56.35,0,,,,,,,,"{""start"": 400, ""count"": 19, ""interval"": 0.1}"
+r0495,scan,scan_cfg09,nmap_connect,nmap,REJECT,192.168.56.43,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0496,scan,scan_cfg45,custom_slow,python_script,REJECT,192.168.56.73,1,,,,,,,,"{""n_ports"": 5, ""delay"": 0.05, ""jitter"": 0.0, ""order"": ""sorted""}"
+r0497,scan,scan_cfg23,nmap_slow,nmap,REJECT,192.168.56.38,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 5.0, ""n_ports"": 7}"
+r0498,knock,knock_cfg17,knock,nc,DROP,192.168.56.78,1,17.0,8.0,5.0,0.5,0.0,,tcp,
+r0499,scan,scan_cfg28,nmap_udp,nmap,DROP,192.168.56.68,0,,,,,,,,"{""n_ports"": 50}"
+r0500,benign,benign_cfg36,health_check,client_app,DROP,192.168.56.25,1,,,,,,,,"{""ports"": [111, 443, 5201, 5432, 8000, 8443], ""mode"": ""full"", ""g"": 0.05, ""timeout"": 2.0}"
+r0501,benign,benign_cfg16,bulk_iperf,client_app,REJECT,192.168.56.49,0,,,,,,,,"{""streams"": 2}"
+r0502,knock,knock_cfg06,knock,scapy,REJECT,192.168.56.74,1,6.0,7.0,0.05,0.2,1.0,between,udp,
+r0503,scan,scan_cfg46,custom_slow,python_script,REJECT,192.168.56.45,1,,,,,,,,"{""n_ports"": 6, ""delay"": 0.2, ""jitter"": 0.2, ""order"": ""random""}"
+r0504,scan,scan_cfg03,nmap_syn_fast,nmap,REJECT,192.168.56.26,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0505,benign,benign_cfg23,icmp_ping,client_app,DROP,192.168.56.35,0,,,,,,,,"{""interval"": 0.2}"
+r0506,knock,knock_cfg02,knock,knock_client,REJECT,192.168.56.26,0,2.0,8.0,5.0,0.0,0.0,,tcp,
+r0507,knock,knock_cfg21,knock,knock_client,DROP,192.168.56.65,0,21.0,3.0,5.0,0.0,0.0,,tcp,
+r0508,knock,knock_cfg49,knock,nc,DROP,192.168.56.26,0,49.0,7.0,0.2,0.0,0.0,,udp,
+r0509,scan,scan_cfg22,nmap_slow,nmap,DROP,192.168.56.46,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 5.0, ""n_ports"": 14}"
+r0510,knock,knock_cfg19,knock,scapy,DROP,192.168.56.39,1,19.0,6.0,5.0,0.2,1.0,before,tcp,
+r0511,scan,scan_cfg45,custom_slow,python_script,REJECT,192.168.56.53,1,,,,,,,,"{""n_ports"": 5, ""delay"": 0.05, ""jitter"": 0.0, ""order"": ""sorted""}"
+r0512,scan,scan_cfg16,nmap_top,nmap,DROP,192.168.56.52,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0513,knock,knock_cfg47,knock,scapy,DROP,192.168.56.30,1,47.0,3.0,5.0,0.5,0.0,,mixed,
+r0514,knock,knock_cfg47,knock,scapy,DROP,192.168.56.63,1,47.0,3.0,1.0,0.2,1.0,before,tcp,
+r0515,benign,benign_cfg05,web_browse,client_app,REJECT,192.168.56.43,0,,,,,,,,"{""nmin"": 3, ""nmax"": 8, ""think"": 0.5, ""scale"": 3.0, ""port"": ""443""}"
+r0516,benign,benign_cfg08,web_browse,client_app,DROP,192.168.56.42,0,,,,,,,,"{""nmin"": 2, ""nmax"": 8, ""think"": 4.0, ""scale"": 0.3, ""port"": ""80""}"
+r0517,benign,benign_cfg04,web_browse,client_app,DROP,192.168.56.26,0,,,,,,,,"{""nmin"": 1, ""nmax"": 6, ""think"": 2.0, ""scale"": 1.0, ""port"": ""mixed""}"
+r0518,knock,knock_cfg44,knock,hping3,REJECT,192.168.56.56,0,44.0,6.0,2.0,0.2,0.0,,udp,
+r0519,knock,knock_cfg27,knock,nc,DROP,192.168.56.37,1,27.0,8.0,1.0,0.5,0.0,,tcp,
+r0520,knock,knock_cfg35,knock,knock_client,DROP,192.168.56.63,1,35.0,3.0,0.2,0.5,0.0,,udp,
+r0521,scan,scan_cfg01,nmap_syn_fast,nmap,DROP,192.168.56.78,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 1000}"
+r0522,scan,scan_cfg47,custom_slow,python_script,DROP,192.168.56.40,1,,,,,,,,"{""n_ports"": 5, ""delay"": 0.5, ""jitter"": 0.2, ""order"": ""random""}"
+r0523,knock,knock_cfg34,knock,hping3,DROP,192.168.56.54,1,34.0,3.0,2.0,0.2,1.0,between,tcp,
+r0524,scan,scan_cfg30,nmap_stealth,nmap,DROP,192.168.56.23,0,,,,,,,,"{""flag"": ""NULL"", ""n_ports"": 100}"
+r0525,benign,benign_cfg26,multi_service,client_app,REJECT,192.168.56.45,1,,,,,,,,"{""ports"": [443, 5201], ""think"": 0.3}"
+r0526,scan,scan_cfg40,hping3_sweep,hping3,REJECT,192.168.56.27,0,,,,,,,,"{""start"": 1000, ""count"": 35, ""interval"": 1.0}"
+r0527,benign,benign_cfg13,web_api,client_app,DROP,192.168.56.65,0,,,,,,,,"{""mean_gap"": 1.0, ""port"": 443}"
+r0528,knock,knock_cfg44,knock,scapy,REJECT,192.168.56.48,1,44.0,6.0,2.0,0.5,1.0,before,tcp,
+r0529,benign,benign_cfg05,web_browse,client_app,REJECT,192.168.56.40,0,,,,,,,,"{""nmin"": 3, ""nmax"": 8, ""think"": 0.5, ""scale"": 3.0, ""port"": ""443""}"
+r0530,knock,knock_cfg31,knock,knock_client,REJECT,192.168.56.55,0,31.0,6.0,0.5,0.0,0.0,,tcp,
+r0531,scan,scan_cfg15,nmap_top,nmap,DROP,192.168.56.28,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 100}"
+r0532,benign,benign_cfg31,multi_service,client_app,REJECT,192.168.56.29,1,,,,,,,,"{""ports"": [22, 443], ""think"": 1.0}"
+r0533,benign,benign_cfg22,icmp_ping,client_app,REJECT,192.168.56.63,0,,,,,,,,"{""interval"": 0.01}"
+r0534,benign,benign_cfg44,retry_single,client_app,REJECT,192.168.56.64,1,,,,,,,,"{""port"": 5432, ""n"": 3, ""sched"": ""fixed"", ""base"": 2.0}"
+r0535,benign,benign_cfg49,retry_failover,client_app,DROP,192.168.56.79,1,,,,,,,,"{""base_port"": 5000, ""k"": 3, ""interval"": 0.5}"
+r0536,scan,scan_cfg25,nmap_slow,nmap,DROP,192.168.56.65,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 5.0, ""n_ports"": 21}"
+r0537,knock,knock_cfg22,knock,nc,REJECT,192.168.56.26,0,22.0,8.0,1.0,0.0,0.0,,tcp,
+r0538,knock,knock_cfg25,knock,hping3,DROP,192.168.56.58,0,25.0,7.0,0.05,0.0,0.0,,tcp,
+r0539,benign,benign_cfg26,multi_service,client_app,REJECT,192.168.56.50,1,,,,,,,,"{""ports"": [443, 5201], ""think"": 0.3}"
+r0540,knock,knock_cfg15,knock,hping3,DROP,192.168.56.71,1,15.0,6.0,0.5,0.5,0.0,,udp,
+r0541,knock,knock_cfg33,knock,knock_client,REJECT,192.168.56.71,0,33.0,5.0,5.0,0.0,0.0,,tcp,
+r0542,scan,scan_cfg31,nmap_stealth,nmap,REJECT,192.168.56.27,0,,,,,,,,"{""flag"": ""XMAS"", ""n_ports"": 1000}"
+r0543,benign,benign_cfg36,health_check,client_app,REJECT,192.168.56.47,1,,,,,,,,"{""ports"": [111, 443, 5201, 5432, 8000, 8443], ""mode"": ""full"", ""g"": 0.05, ""timeout"": 2.0}"
+r0544,knock,knock_cfg00,knock,knock_client,REJECT,192.168.56.49,0,0.0,6.0,0.5,0.0,0.0,,tcp,
+r0545,scan,scan_cfg23,nmap_slow,nmap,REJECT,192.168.56.36,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 5.0, ""n_ports"": 7}"
+r0546,scan,scan_cfg24,nmap_slow,nmap,DROP,192.168.56.33,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 1.0, ""n_ports"": 28}"
+r0547,benign,benign_cfg15,web_api,client_app,REJECT,192.168.56.31,0,,,,,,,,"{""mean_gap"": 1.0, ""port"": 80}"
+r0548,knock,knock_cfg46,knock,hping3,REJECT,192.168.56.56,0,46.0,3.0,2.0,0.0,0.0,,udp,
+r0549,knock,knock_cfg38,knock,scapy,REJECT,192.168.56.32,0,38.0,7.0,5.0,0.0,0.0,,udp,
+r0550,scan,scan_cfg43,nmap_fewports,nmap,DROP,192.168.56.56,1,,,,,,,,"{""n_ports"": 3}"
+r0551,knock,knock_cfg22,knock,nc,REJECT,192.168.56.29,1,22.0,8.0,5.0,0.0,2.0,between,tcp,
+r0552,knock,knock_cfg18,knock,nc,REJECT,192.168.56.71,1,18.0,5.0,0.05,0.0,1.0,before,tcp,
+r0553,scan,scan_cfg25,nmap_slow,nmap,DROP,192.168.56.57,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 5.0, ""n_ports"": 21}"
+r0554,knock,knock_cfg29,knock,knock_client,REJECT,192.168.56.58,0,29.0,8.0,1.0,0.0,0.0,,tcp,
+r0555,scan,scan_cfg46,custom_slow,python_script,DROP,192.168.56.68,1,,,,,,,,"{""n_ports"": 6, ""delay"": 0.2, ""jitter"": 0.2, ""order"": ""random""}"
+r0556,knock,knock_cfg38,knock,scapy,REJECT,192.168.56.49,1,38.0,7.0,2.0,0.0,3.0,between,tcp,
+r0557,benign,benign_cfg01,web_browse,client_app,DROP,192.168.56.57,0,,,,,,,,"{""nmin"": 2, ""nmax"": 5, ""think"": 4.0, ""scale"": 0.3, ""port"": ""443""}"
+r0558,scan,scan_cfg03,nmap_syn_fast,nmap,REJECT,192.168.56.25,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0559,scan,scan_cfg08,nmap_connect,nmap,REJECT,192.168.56.74,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0560,knock,knock_cfg02,knock,nc,REJECT,192.168.56.40,1,2.0,8.0,5.0,0.0,2.0,before,mixed,
+r0561,knock,knock_cfg37,knock,nc,REJECT,192.168.56.68,0,37.0,7.0,2.0,0.0,0.0,,udp,
+r0562,knock,knock_cfg30,knock,knock_client,DROP,192.168.56.70,0,30.0,3.0,1.0,0.0,0.0,,tcp,
+r0563,benign,benign_cfg45,retry_single,client_app,REJECT,192.168.56.43,1,,,,,,,,"{""port"": 8443, ""n"": 7, ""sched"": ""fixed"", ""base"": 2.0}"
+r0564,scan,scan_cfg32,masscan,masscan,REJECT,192.168.56.49,0,,,,,,,,"{""rate"": 2000.0, ""n_ports"": 100}"
+r0565,knock,knock_cfg04,knock,hping3,REJECT,192.168.56.56,0,4.0,5.0,5.0,0.0,0.0,,mixed,
+r0566,benign,benign_cfg27,multi_service,client_app,DROP,192.168.56.52,1,,,,,,,,"{""ports"": [8443, 80, 443, 3000], ""think"": 2.0}"
+r0567,knock,knock_cfg03,knock,nc,REJECT,192.168.56.28,0,3.0,7.0,5.0,0.0,0.0,,tcp,
+r0568,knock,knock_cfg28,knock,hping3,REJECT,192.168.56.80,1,28.0,3.0,5.0,0.2,1.0,before,udp,
+r0569,benign,benign_cfg39,health_check,client_app,REJECT,192.168.56.71,1,,,,,,,,"{""ports"": [5201, 8443, 80, 8000, 8080, 9090, 111], ""mode"": ""full"", ""g"": 0.1, ""timeout"": 1.0}"
+r0570,benign,benign_cfg42,health_check,client_app,REJECT,192.168.56.27,1,,,,,,,,"{""ports"": [22, 25, 80, 111, 3306, 5432, 6379, 8000, 8443], ""mode"": ""full"", ""g"": 0.05, ""timeout"": 1.0}"
+r0571,benign,benign_cfg23,icmp_ping,client_app,REJECT,192.168.56.64,0,,,,,,,,"{""interval"": 0.2}"
+r0572,scan,scan_cfg49,custom_slow,python_script,DROP,192.168.56.57,1,,,,,,,,"{""n_ports"": 4, ""delay"": 1.0, ""jitter"": 0.2, ""order"": ""random""}"
+r0573,benign,benign_cfg41,health_check,client_app,DROP,192.168.56.59,1,,,,,,,,"{""ports"": [443, 9090, 5432, 6379, 25], ""mode"": ""full"", ""g"": 1.0, ""timeout"": 2.0}"
+r0574,knock,knock_cfg46,knock,nc,REJECT,192.168.56.33,0,46.0,3.0,1.0,0.0,0.0,,udp,
+r0575,scan,scan_cfg43,nmap_fewports,nmap,DROP,192.168.56.49,1,,,,,,,,"{""n_ports"": 3}"
+r0576,benign,benign_cfg13,web_api,client_app,REJECT,192.168.56.36,0,,,,,,,,"{""mean_gap"": 1.0, ""port"": 443}"
+r0577,scan,scan_cfg33,masscan,masscan,REJECT,192.168.56.63,0,,,,,,,,"{""rate"": 10000.0, ""n_ports"": 1000}"
+r0578,scan,scan_cfg29,nmap_stealth,nmap,DROP,192.168.56.30,0,,,,,,,,"{""flag"": ""FIN"", ""n_ports"": 100}"
+r0579,knock,knock_cfg18,knock,knock_client,REJECT,192.168.56.29,0,18.0,5.0,1.0,0.2,0.0,,tcp,
+r0580,benign,benign_cfg25,icmp_ping,client_app,REJECT,192.168.56.65,0,,,,,,,,"{""interval"": 0.5}"
+r0581,scan,scan_cfg23,nmap_slow,nmap,REJECT,192.168.56.59,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 5.0, ""n_ports"": 7}"
+r0582,knock,knock_cfg20,knock,hping3,DROP,192.168.56.28,1,20.0,5.0,0.5,0.5,0.0,,tcp,
+r0583,scan,scan_cfg22,nmap_slow,nmap,DROP,192.168.56.25,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 5.0, ""n_ports"": 14}"
+r0584,benign,benign_cfg28,multi_service,client_app,REJECT,192.168.56.66,1,,,,,,,,"{""ports"": [8443, 80, 3000, 8080], ""think"": 2.0}"
+r0585,benign,benign_cfg06,web_browse,client_app,DROP,192.168.56.74,0,,,,,,,,"{""nmin"": 1, ""nmax"": 7, ""think"": 2.0, ""scale"": 3.0, ""port"": ""mixed""}"
+r0586,knock,knock_cfg33,knock,nc,REJECT,192.168.56.69,0,33.0,5.0,0.5,0.2,0.0,,tcp,
+r0587,benign,benign_cfg48,retry_failover,client_app,DROP,192.168.56.55,1,,,,,,,,"{""base_port"": 5000, ""k"": 2, ""interval"": 2.0}"
+r0588,knock,knock_cfg16,knock,hping3,REJECT,192.168.56.63,0,16.0,5.0,2.0,0.0,0.0,,tcp,
+r0589,knock,knock_cfg01,knock,knock_client,DROP,192.168.56.30,1,1.0,3.0,0.05,0.0,2.0,between,tcp,
+r0590,benign,benign_cfg43,retry_single,client_app,REJECT,192.168.56.22,1,,,,,,,,"{""port"": 5432, ""n"": 5, ""sched"": ""backoff"", ""base"": 3.0}"
+r0591,benign,benign_cfg47,retry_single,client_app,DROP,192.168.56.56,1,,,,,,,,"{""port"": 8443, ""n"": 5, ""sched"": ""fixed"", ""base"": 2.0}"
+r0592,benign,benign_cfg30,multi_service,client_app,REJECT,192.168.56.57,1,,,,,,,,"{""ports"": [3000, 8443, 443, 8080], ""think"": 2.0}"
+r0593,knock,knock_cfg24,knock,hping3,DROP,192.168.56.21,0,24.0,3.0,0.05,0.2,0.0,,tcp,
+r0594,knock,knock_cfg48,knock,knock_client,DROP,192.168.56.71,1,48.0,8.0,2.0,0.0,2.0,between,udp,
+r0595,benign,benign_cfg12,web_api,client_app,DROP,192.168.56.25,0,,,,,,,,"{""mean_gap"": 0.05, ""port"": 443}"
+r0596,benign,benign_cfg38,health_check,client_app,REJECT,192.168.56.33,1,,,,,,,,"{""ports"": [22, 80, 111, 443, 3306, 5432, 8000, 8080, 8443, 9090], ""mode"": ""full"", ""g"": 1.0, ""timeout"": 1.0}"
+r0597,benign,benign_cfg40,health_check,client_app,REJECT,192.168.56.66,1,,,,,,,,"{""ports"": [22, 25, 80, 6379, 9090], ""mode"": ""synonly"", ""g"": 0.05, ""timeout"": 1.0}"
+r0598,benign,benign_cfg20,bulk_iperf,client_app,DROP,192.168.56.25,0,,,,,,,,"{""streams"": 3}"
+r0599,knock,knock_cfg26,knock,knock_client,REJECT,192.168.56.56,1,26.0,6.0,0.05,0.0,1.0,after,udp,
+r0600,scan,scan_cfg43,nmap_fewports,nmap,DROP,192.168.56.68,1,,,,,,,,"{""n_ports"": 3}"
+r0601,scan,scan_cfg03,nmap_syn_fast,nmap,DROP,192.168.56.44,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0602,benign,benign_cfg38,health_check,client_app,DROP,192.168.56.27,1,,,,,,,,"{""ports"": [22, 80, 111, 443, 3306, 5432, 8000, 8080, 8443, 9090], ""mode"": ""full"", ""g"": 1.0, ""timeout"": 1.0}"
+r0603,scan,scan_cfg49,custom_slow,python_script,REJECT,192.168.56.80,1,,,,,,,,"{""n_ports"": 4, ""delay"": 1.0, ""jitter"": 0.2, ""order"": ""random""}"
+r0604,scan,scan_cfg39,hping3_sweep,hping3,REJECT,192.168.56.70,0,,,,,,,,"{""start"": 75, ""count"": 24, ""interval"": 0.5}"
+r0605,scan,scan_cfg35,masscan,masscan,REJECT,192.168.56.25,0,,,,,,,,"{""rate"": 5000.0, ""n_ports"": 100}"
+r0606,scan,scan_cfg49,custom_slow,python_script,REJECT,192.168.56.38,1,,,,,,,,"{""n_ports"": 4, ""delay"": 1.0, ""jitter"": 0.2, ""order"": ""random""}"
+r0607,benign,benign_cfg31,multi_service,client_app,DROP,192.168.56.36,1,,,,,,,,"{""ports"": [22, 443], ""think"": 1.0}"
+r0608,benign,benign_cfg00,web_browse,client_app,DROP,192.168.56.72,0,,,,,,,,"{""nmin"": 3, ""nmax"": 4, ""think"": 4.0, ""scale"": 1.0, ""port"": ""443""}"
+r0609,knock,knock_cfg41,knock,nc,DROP,192.168.56.71,1,41.0,8.0,0.05,0.5,0.0,,tcp,
+r0610,scan,scan_cfg39,hping3_sweep,hping3,DROP,192.168.56.69,0,,,,,,,,"{""start"": 75, ""count"": 39, ""interval"": 0.5}"
+r0611,scan,scan_cfg33,masscan,masscan,DROP,192.168.56.41,0,,,,,,,,"{""rate"": 10000.0, ""n_ports"": 1000}"
+r0612,benign,benign_cfg04,web_browse,client_app,DROP,192.168.56.33,0,,,,,,,,"{""nmin"": 1, ""nmax"": 6, ""think"": 2.0, ""scale"": 1.0, ""port"": ""mixed""}"
+r0613,knock,knock_cfg04,knock,nc,DROP,192.168.56.52,1,4.0,5.0,0.2,0.5,0.0,,udp,
+r0614,knock,knock_cfg29,knock,scapy,DROP,192.168.56.48,0,29.0,8.0,5.0,0.2,0.0,,mixed,
+r0615,benign,benign_cfg18,bulk_iperf,client_app,DROP,192.168.56.21,0,,,,,,,,"{""streams"": 2}"
+r0616,scan,scan_cfg09,nmap_connect,nmap,DROP,192.168.56.65,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0617,knock,knock_cfg11,knock,nc,REJECT,192.168.56.55,1,11.0,7.0,0.5,0.0,2.0,between,mixed,
+r0618,benign,benign_cfg46,retry_single,client_app,REJECT,192.168.56.76,1,,,,,,,,"{""port"": 8443, ""n"": 6, ""sched"": ""fixed"", ""base"": 2.0}"
+r0619,benign,benign_cfg01,web_browse,client_app,REJECT,192.168.56.45,0,,,,,,,,"{""nmin"": 2, ""nmax"": 5, ""think"": 4.0, ""scale"": 0.3, ""port"": ""443""}"
+r0620,knock,knock_cfg24,knock,nc,DROP,192.168.56.26,0,24.0,3.0,2.0,0.2,0.0,,tcp,
+r0621,scan,scan_cfg44,nmap_fewports,nmap,DROP,192.168.56.74,1,,,,,,,,"{""n_ports"": 7}"
+r0622,scan,scan_cfg44,nmap_fewports,nmap,REJECT,192.168.56.32,1,,,,,,,,"{""n_ports"": 7}"
+r0623,knock,knock_cfg25,knock,nc,DROP,192.168.56.62,1,25.0,7.0,0.2,0.5,0.0,,mixed,
+r0624,knock,knock_cfg31,knock,knock_client,DROP,192.168.56.25,1,31.0,6.0,5.0,0.2,3.0,before,tcp,
+r0625,benign,benign_cfg37,health_check,client_app,REJECT,192.168.56.38,1,,,,,,,,"{""ports"": [22, 8080, 6379, 80, 5201], ""mode"": ""synonly"", ""g"": 0.05, ""timeout"": 1.0}"
+r0626,scan,scan_cfg32,masscan,masscan,REJECT,192.168.56.70,0,,,,,,,,"{""rate"": 2000.0, ""n_ports"": 100}"
+r0627,benign,benign_cfg01,web_browse,client_app,DROP,192.168.56.38,0,,,,,,,,"{""nmin"": 2, ""nmax"": 5, ""think"": 4.0, ""scale"": 0.3, ""port"": ""443""}"
+r0628,scan,scan_cfg24,nmap_slow,nmap,DROP,192.168.56.45,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 1.0, ""n_ports"": 28}"
+r0629,scan,scan_cfg43,nmap_fewports,nmap,REJECT,192.168.56.64,1,,,,,,,,"{""n_ports"": 3}"
+r0630,benign,benign_cfg27,multi_service,client_app,DROP,192.168.56.64,1,,,,,,,,"{""ports"": [8443, 80, 443, 3000], ""think"": 2.0}"
+r0631,benign,benign_cfg07,web_browse,client_app,REJECT,192.168.56.52,0,,,,,,,,"{""nmin"": 2, ""nmax"": 4, ""think"": 4.0, ""scale"": 1.0, ""port"": ""80""}"
+r0632,benign,benign_cfg25,icmp_ping,client_app,REJECT,192.168.56.64,0,,,,,,,,"{""interval"": 0.5}"
+r0633,benign,benign_cfg22,icmp_ping,client_app,DROP,192.168.56.54,0,,,,,,,,"{""interval"": 0.01}"
+r0634,knock,knock_cfg40,knock,knock_client,REJECT,192.168.56.43,1,40.0,5.0,2.0,0.5,0.0,,tcp,
+r0635,knock,knock_cfg01,knock,scapy,REJECT,192.168.56.33,1,1.0,3.0,0.05,0.2,3.0,between,tcp,
+r0636,benign,benign_cfg12,web_api,client_app,REJECT,192.168.56.75,0,,,,,,,,"{""mean_gap"": 0.05, ""port"": 443}"
+r0637,scan,scan_cfg17,nmap_top,nmap,REJECT,192.168.56.45,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 20}"
+r0638,scan,scan_cfg39,hping3_sweep,hping3,REJECT,192.168.56.56,0,,,,,,,,"{""start"": 75, ""count"": 38, ""interval"": 0.5}"
+r0639,knock,knock_cfg00,knock,nc,REJECT,192.168.56.42,1,0.0,6.0,0.05,0.5,0.0,,mixed,
+r0640,benign,benign_cfg03,web_browse,client_app,REJECT,192.168.56.39,0,,,,,,,,"{""nmin"": 1, ""nmax"": 8, ""think"": 1.0, ""scale"": 3.0, ""port"": ""80""}"
+r0641,scan,scan_cfg06,nmap_syn_fast,nmap,DROP,192.168.56.25,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 100}"
+r0642,scan,scan_cfg32,masscan,masscan,DROP,192.168.56.34,0,,,,,,,,"{""rate"": 2000.0, ""n_ports"": 100}"
+r0643,scan,scan_cfg02,nmap_syn_fast,nmap,DROP,192.168.56.72,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 100}"
+r0644,benign,benign_cfg37,health_check,client_app,REJECT,192.168.56.36,1,,,,,,,,"{""ports"": [22, 8080, 6379, 80, 5201], ""mode"": ""synonly"", ""g"": 0.05, ""timeout"": 1.0}"
+r0645,knock,knock_cfg33,knock,hping3,DROP,192.168.56.78,1,33.0,5.0,0.05,0.5,2.0,before,tcp,
+r0646,benign,benign_cfg20,bulk_iperf,client_app,REJECT,192.168.56.27,0,,,,,,,,"{""streams"": 3}"
+r0647,scan,scan_cfg08,nmap_connect,nmap,DROP,192.168.56.64,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0648,benign,benign_cfg02,web_browse,client_app,DROP,192.168.56.71,0,,,,,,,,"{""nmin"": 1, ""nmax"": 4, ""think"": 0.5, ""scale"": 1.0, ""port"": ""80""}"
+r0649,knock,knock_cfg39,knock,scapy,REJECT,192.168.56.37,1,39.0,8.0,5.0,0.0,1.0,before,udp,
+r0650,scan,scan_cfg47,custom_slow,python_script,DROP,192.168.56.55,1,,,,,,,,"{""n_ports"": 5, ""delay"": 0.5, ""jitter"": 0.2, ""order"": ""random""}"
+r0651,knock,knock_cfg21,knock,nc,DROP,192.168.56.31,1,21.0,3.0,0.05,0.5,0.0,,udp,
+r0652,scan,scan_cfg34,masscan,masscan,DROP,192.168.56.64,0,,,,,,,,"{""rate"": 2000.0, ""n_ports"": 1000}"
+r0653,benign,benign_cfg39,health_check,client_app,REJECT,192.168.56.35,1,,,,,,,,"{""ports"": [5201, 8443, 80, 8000, 8080, 9090, 111], ""mode"": ""full"", ""g"": 0.1, ""timeout"": 1.0}"
+r0654,benign,benign_cfg29,multi_service,client_app,DROP,192.168.56.52,1,,,,,,,,"{""ports"": [443, 3000], ""think"": 0.3}"
+r0655,knock,knock_cfg14,knock,scapy,DROP,192.168.56.59,0,14.0,5.0,0.05,0.2,0.0,,tcp,
+r0656,benign,benign_cfg48,retry_failover,client_app,DROP,192.168.56.74,1,,,,,,,,"{""base_port"": 5000, ""k"": 2, ""interval"": 2.0}"
+r0657,knock,knock_cfg30,knock,scapy,DROP,192.168.56.65,1,30.0,3.0,5.0,0.5,0.0,,tcp,
+r0658,benign,benign_cfg21,icmp_ping,client_app,REJECT,192.168.56.56,0,,,,,,,,"{""interval"": 0.01}"
+r0659,scan,scan_cfg01,nmap_syn_fast,nmap,REJECT,192.168.56.31,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 1000}"
+r0660,knock,knock_cfg14,knock,scapy,DROP,192.168.56.32,1,14.0,5.0,5.0,0.5,0.0,,tcp,
+r0661,benign,benign_cfg45,retry_single,client_app,DROP,192.168.56.50,1,,,,,,,,"{""port"": 8443, ""n"": 7, ""sched"": ""fixed"", ""base"": 2.0}"
+r0662,benign,benign_cfg29,multi_service,client_app,DROP,192.168.56.25,1,,,,,,,,"{""ports"": [443, 3000], ""think"": 0.3}"
+r0663,scan,scan_cfg23,nmap_slow,nmap,REJECT,192.168.56.78,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 5.0, ""n_ports"": 7}"
+r0664,scan,scan_cfg41,hping3_sweep,hping3,REJECT,192.168.56.50,0,,,,,,,,"{""start"": 400, ""count"": 15, ""interval"": 0.1}"
+r0665,scan,scan_cfg25,nmap_slow,nmap,DROP,192.168.56.41,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 5.0, ""n_ports"": 21}"
+r0666,scan,scan_cfg45,custom_slow,python_script,DROP,192.168.56.70,1,,,,,,,,"{""n_ports"": 5, ""delay"": 0.05, ""jitter"": 0.0, ""order"": ""sorted""}"
+r0667,scan,scan_cfg21,nmap_slow,nmap,DROP,192.168.56.58,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 1.0, ""n_ports"": 18}"
+r0668,benign,benign_cfg32,multi_service,client_app,DROP,192.168.56.76,1,,,,,,,,"{""ports"": [22, 3000, 8443, 8080, 80], ""think"": 0.3}"
+r0669,benign,benign_cfg41,health_check,client_app,DROP,192.168.56.77,1,,,,,,,,"{""ports"": [443, 9090, 5432, 6379, 25], ""mode"": ""full"", ""g"": 1.0, ""timeout"": 2.0}"
+r0670,scan,scan_cfg14,nmap_top,nmap,REJECT,192.168.56.38,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 20}"
+r0671,benign,benign_cfg36,health_check,client_app,DROP,192.168.56.48,1,,,,,,,,"{""ports"": [111, 443, 5201, 5432, 8000, 8443], ""mode"": ""full"", ""g"": 0.05, ""timeout"": 2.0}"
+r0672,scan,scan_cfg25,nmap_slow,nmap,DROP,192.168.56.37,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 5.0, ""n_ports"": 21}"
+r0673,benign,benign_cfg27,multi_service,client_app,REJECT,192.168.56.49,1,,,,,,,,"{""ports"": [8443, 80, 443, 3000], ""think"": 2.0}"
+r0674,scan,scan_cfg21,nmap_slow,nmap,DROP,192.168.56.73,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 1.0, ""n_ports"": 18}"
+r0675,knock,knock_cfg27,knock,scapy,REJECT,192.168.56.65,0,27.0,8.0,0.5,0.2,0.0,,tcp,
+r0676,scan,scan_cfg10,nmap_connect,nmap,DROP,192.168.56.23,0,,,,,,,,"{""timing"": ""T4"", ""n_ports"": 100}"
+r0677,benign,benign_cfg15,web_api,client_app,DROP,192.168.56.27,0,,,,,,,,"{""mean_gap"": 1.0, ""port"": 80}"
+r0678,knock,knock_cfg19,knock,hping3,DROP,192.168.56.52,0,19.0,6.0,2.0,0.0,0.0,,tcp,
+r0679,benign,benign_cfg32,multi_service,client_app,DROP,192.168.56.30,1,,,,,,,,"{""ports"": [22, 3000, 8443, 8080, 80], ""think"": 0.3}"
+r0680,scan,scan_cfg05,nmap_syn_fast,nmap,DROP,192.168.56.40,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 1000}"
+r0681,scan,scan_cfg31,nmap_stealth,nmap,DROP,192.168.56.67,0,,,,,,,,"{""flag"": ""XMAS"", ""n_ports"": 1000}"
+r0682,benign,benign_cfg24,icmp_ping,client_app,DROP,192.168.56.60,0,,,,,,,,"{""interval"": 0.5}"
+r0683,scan,scan_cfg41,hping3_sweep,hping3,DROP,192.168.56.75,0,,,,,,,,"{""start"": 400, ""count"": 15, ""interval"": 0.1}"
+r0684,benign,benign_cfg26,multi_service,client_app,REJECT,192.168.56.29,1,,,,,,,,"{""ports"": [443, 5201], ""think"": 0.3}"
+r0685,knock,knock_cfg46,knock,hping3,REJECT,192.168.56.51,0,46.0,3.0,5.0,0.2,0.0,,tcp,
+r0686,benign,benign_cfg24,icmp_ping,client_app,DROP,192.168.56.73,0,,,,,,,,"{""interval"": 0.5}"
+r0687,benign,benign_cfg35,health_check,client_app,REJECT,192.168.56.21,1,,,,,,,,"{""ports"": [8443, 111, 5432, 8000, 25, 22], ""mode"": ""full"", ""g"": 0.5, ""timeout"": 1.0}"
+r0688,benign,benign_cfg11,web_api,client_app,REJECT,192.168.56.61,0,,,,,,,,"{""mean_gap"": 0.05, ""port"": 443}"
+r0689,benign,benign_cfg22,icmp_ping,client_app,DROP,192.168.56.39,0,,,,,,,,"{""interval"": 0.01}"
+r0690,benign,benign_cfg27,multi_service,client_app,DROP,192.168.56.41,1,,,,,,,,"{""ports"": [8443, 80, 443, 3000], ""think"": 2.0}"
+r0691,knock,knock_cfg48,knock,scapy,DROP,192.168.56.34,1,48.0,8.0,0.5,0.5,3.0,between,tcp,
+r0692,knock,knock_cfg30,knock,nc,DROP,192.168.56.67,0,30.0,3.0,5.0,0.2,0.0,,tcp,
+r0693,knock,knock_cfg13,knock,nc,REJECT,192.168.56.65,1,13.0,3.0,5.0,0.0,1.0,between,tcp,
+r0694,knock,knock_cfg07,knock,nc,REJECT,192.168.56.56,1,7.0,6.0,0.05,0.5,0.0,,mixed,
+r0695,benign,benign_cfg24,icmp_ping,client_app,REJECT,192.168.56.61,0,,,,,,,,"{""interval"": 0.5}"
+r0696,scan,scan_cfg07,nmap_syn_fast,nmap,REJECT,192.168.56.63,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0697,scan,scan_cfg22,nmap_slow,nmap,REJECT,192.168.56.29,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 5.0, ""n_ports"": 14}"
+r0698,benign,benign_cfg42,health_check,client_app,DROP,192.168.56.32,1,,,,,,,,"{""ports"": [22, 25, 80, 111, 3306, 5432, 6379, 8000, 8443], ""mode"": ""full"", ""g"": 0.05, ""timeout"": 1.0}"
+r0699,benign,benign_cfg00,web_browse,client_app,REJECT,192.168.56.57,0,,,,,,,,"{""nmin"": 3, ""nmax"": 4, ""think"": 4.0, ""scale"": 1.0, ""port"": ""443""}"
+r0700,knock,knock_cfg24,knock,knock_client,REJECT,192.168.56.39,1,24.0,3.0,0.05,0.5,0.0,,tcp,
+r0701,knock,knock_cfg07,knock,hping3,REJECT,192.168.56.43,1,7.0,6.0,2.0,0.5,2.0,between,udp,
+r0702,knock,knock_cfg37,knock,hping3,REJECT,192.168.56.48,1,37.0,7.0,5.0,0.5,0.0,,tcp,
+r0703,benign,benign_cfg15,web_api,client_app,REJECT,192.168.56.40,0,,,,,,,,"{""mean_gap"": 1.0, ""port"": 80}"
+r0704,knock,knock_cfg27,knock,scapy,REJECT,192.168.56.66,0,27.0,8.0,0.2,0.0,0.0,,tcp,
+r0705,scan,scan_cfg27,nmap_udp,nmap,DROP,192.168.56.47,0,,,,,,,,"{""n_ports"": 100}"
+r0706,scan,scan_cfg21,nmap_slow,nmap,REJECT,192.168.56.56,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 1.0, ""n_ports"": 18}"
+r0707,knock,knock_cfg37,knock,hping3,REJECT,192.168.56.38,1,37.0,7.0,0.05,0.5,0.0,,udp,
+r0708,benign,benign_cfg20,bulk_iperf,client_app,REJECT,192.168.56.74,0,,,,,,,,"{""streams"": 3}"
+r0709,benign,benign_cfg43,retry_single,client_app,REJECT,192.168.56.66,1,,,,,,,,"{""port"": 5432, ""n"": 5, ""sched"": ""backoff"", ""base"": 3.0}"
+r0710,knock,knock_cfg01,knock,nc,DROP,192.168.56.40,0,1.0,3.0,0.2,0.0,0.0,,tcp,
+r0711,scan,scan_cfg47,custom_slow,python_script,REJECT,192.168.56.56,1,,,,,,,,"{""n_ports"": 5, ""delay"": 0.5, ""jitter"": 0.2, ""order"": ""random""}"
+r0712,benign,benign_cfg45,retry_single,client_app,REJECT,192.168.56.59,1,,,,,,,,"{""port"": 8443, ""n"": 7, ""sched"": ""fixed"", ""base"": 2.0}"
+r0713,benign,benign_cfg34,health_check,client_app,DROP,192.168.56.58,1,,,,,,,,"{""ports"": [80, 111, 3306, 5201, 5432, 6379, 8000, 8080, 9090], ""mode"": ""synonly"", ""g"": 0.1, ""timeout"": 1.0}"
+r0714,scan,scan_cfg10,nmap_connect,nmap,DROP,192.168.56.37,0,,,,,,,,"{""timing"": ""T4"", ""n_ports"": 100}"
+r0715,benign,benign_cfg39,health_check,client_app,REJECT,192.168.56.25,1,,,,,,,,"{""ports"": [5201, 8443, 80, 8000, 8080, 9090, 111], ""mode"": ""full"", ""g"": 0.1, ""timeout"": 1.0}"
+r0716,benign,benign_cfg15,web_api,client_app,DROP,192.168.56.30,0,,,,,,,,"{""mean_gap"": 1.0, ""port"": 80}"
+r0717,knock,knock_cfg26,knock,hping3,REJECT,192.168.56.42,1,26.0,6.0,0.5,0.5,0.0,,tcp,
+r0718,knock,knock_cfg36,knock,hping3,REJECT,192.168.56.39,1,36.0,4.0,2.0,0.0,2.0,before,mixed,
+r0719,benign,benign_cfg26,multi_service,client_app,REJECT,192.168.56.61,1,,,,,,,,"{""ports"": [443, 5201], ""think"": 0.3}"
+r0720,benign,benign_cfg41,health_check,client_app,REJECT,192.168.56.46,1,,,,,,,,"{""ports"": [443, 9090, 5432, 6379, 25], ""mode"": ""full"", ""g"": 1.0, ""timeout"": 2.0}"
+r0721,benign,benign_cfg32,multi_service,client_app,REJECT,192.168.56.30,1,,,,,,,,"{""ports"": [22, 3000, 8443, 8080, 80], ""think"": 0.3}"
+r0722,scan,scan_cfg37,hping3_sweep,hping3,DROP,192.168.56.62,0,,,,,,,,"{""start"": 1, ""count"": 20, ""interval"": 1.0}"
+r0723,benign,benign_cfg07,web_browse,client_app,REJECT,192.168.56.43,0,,,,,,,,"{""nmin"": 2, ""nmax"": 4, ""think"": 4.0, ""scale"": 1.0, ""port"": ""80""}"
+r0724,scan,scan_cfg14,nmap_top,nmap,REJECT,192.168.56.61,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 20}"
+r0725,scan,scan_cfg05,nmap_syn_fast,nmap,REJECT,192.168.56.38,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 1000}"
+r0726,scan,scan_cfg11,nmap_connect,nmap,REJECT,192.168.56.65,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0727,knock,knock_cfg42,knock,nc,REJECT,192.168.56.42,0,42.0,3.0,0.5,0.2,0.0,,udp,
+r0728,knock,knock_cfg19,knock,scapy,DROP,192.168.56.49,0,19.0,6.0,0.05,0.0,0.0,,tcp,
+r0729,scan,scan_cfg00,nmap_syn_fast,nmap,DROP,192.168.56.37,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 100}"
+r0730,scan,scan_cfg01,nmap_syn_fast,nmap,REJECT,192.168.56.24,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 1000}"
+r0731,scan,scan_cfg43,nmap_fewports,nmap,REJECT,192.168.56.63,1,,,,,,,,"{""n_ports"": 3}"
+r0732,scan,scan_cfg06,nmap_syn_fast,nmap,DROP,192.168.56.52,0,,,,,,,,"{""timing"": ""T5"", ""n_ports"": 100}"
+r0733,knock,knock_cfg42,knock,scapy,DROP,192.168.56.67,1,42.0,3.0,0.5,0.5,3.0,after,tcp,
+r0734,benign,benign_cfg25,icmp_ping,client_app,DROP,192.168.56.23,0,,,,,,,,"{""interval"": 0.5}"
+r0735,scan,scan_cfg36,masscan,masscan,DROP,192.168.56.45,0,,,,,,,,"{""rate"": 1000.0, ""n_ports"": 1000}"
+r0736,knock,knock_cfg09,knock,hping3,DROP,192.168.56.73,0,9.0,6.0,0.05,0.0,0.0,,mixed,
+r0737,benign,benign_cfg00,web_browse,client_app,DROP,192.168.56.62,0,,,,,,,,"{""nmin"": 3, ""nmax"": 4, ""think"": 4.0, ""scale"": 1.0, ""port"": ""443""}"
+r0738,scan,scan_cfg03,nmap_syn_fast,nmap,REJECT,192.168.56.35,0,,,,,,,,"{""timing"": ""T3"", ""n_ports"": 1000}"
+r0739,knock,knock_cfg41,knock,nc,REJECT,192.168.56.56,1,41.0,8.0,0.5,0.5,1.0,after,udp,
+r0740,knock,knock_cfg04,knock,hping3,REJECT,192.168.56.74,0,4.0,5.0,0.05,0.2,0.0,,tcp,
+r0741,scan,scan_cfg34,masscan,masscan,REJECT,192.168.56.32,0,,,,,,,,"{""rate"": 2000.0, ""n_ports"": 1000}"
+r0742,knock,knock_cfg39,knock,scapy,REJECT,192.168.56.48,1,39.0,8.0,5.0,0.5,0.0,,tcp,
+r0743,benign,benign_cfg07,web_browse,client_app,DROP,192.168.56.25,0,,,,,,,,"{""nmin"": 2, ""nmax"": 4, ""think"": 4.0, ""scale"": 1.0, ""port"": ""80""}"
+r0744,knock,knock_cfg23,knock,scapy,DROP,192.168.56.46,0,23.0,6.0,2.0,0.0,0.0,,tcp,
+r0745,benign,benign_cfg48,retry_failover,client_app,DROP,192.168.56.23,1,,,,,,,,"{""base_port"": 5000, ""k"": 2, ""interval"": 2.0}"
+r0746,scan,scan_cfg48,custom_slow,python_script,DROP,192.168.56.73,1,,,,,,,,"{""n_ports"": 8, ""delay"": 0.05, ""jitter"": 0.0, ""order"": ""sorted""}"
+r0747,scan,scan_cfg21,nmap_slow,nmap,REJECT,192.168.56.57,1,,,,,,,,"{""mode"": ""delay"", ""delay"": 1.0, ""n_ports"": 18}"
+r0748,knock,knock_cfg38,knock,scapy,REJECT,192.168.56.41,0,38.0,7.0,5.0,0.0,0.0,,tcp,
+r0749,knock,knock_cfg00,knock,scapy,DROP,192.168.56.76,1,0.0,6.0,0.05,0.5,0.0,,tcp,
+r0750,scan,scan_cfg35,masscan,masscan,DROP,192.168.56.37,0,,,,,,,,"{""rate"": 5000.0, ""n_ports"": 100}"

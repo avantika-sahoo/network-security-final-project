@@ -1,0 +1,51 @@
+{
+    "network": {
+        "interface": "enp0s3",
+        "target_ip": "192.168.56.10",
+        "source_ip": "192.168.56.20",
+        "management_port": 2222,
+        "ssh_port": 22,
+        "api_port": 8080,
+        "iperf_port": 5201
+    },
+    "dataset": {
+        "total_captures": 949,
+        "total_feature_records": 946,
+        "predictive_features": 29,
+        "labels": [
+            "benign",
+            "knock",
+            "scan"
+        ],
+        "class_distribution": {
+            "benign": 350,
+            "scan": 349,
+            "knock": 250
+        }
+    },
+    "paths": {
+        "metadata": "data/metadata.csv",
+        "validation": "data/capture_validation.csv",
+        "pcaps": "data/pcaps",
+        "features": "data/features.csv"
+    },
+    "metadata_columns": [
+        "run_id",
+        "label",
+        "group_id",
+        "subtype",
+        "tool",
+        "fw_mode",
+        "src_ip",
+        "hard_case",
+        "seq_id",
+        "knock_len",
+        "delay_base",
+        "jitter",
+        "n_decoys",
+        "decoy_pos",
+        "knock_proto",
+        "params",
+        "collection_origin"
+    ]
+}
