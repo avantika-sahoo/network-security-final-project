@@ -10,7 +10,7 @@ AI was used to assist with implementing and debugging the dataset collection and
 
 ## AI Conversation Log File
 
-* AI\_LOG\_SAHOO.html
+* AI\_LOG.html
 
 ## AI Conversation Link
 
@@ -31,6 +31,8 @@ I used AI assistance for the following:
 - Troubleshooting metadata inconsistencies and standardizing run identifiers.
 
 - Organizing the GitHub repository and dataset release.
+
+- Assistance for implementing ML models
 
 ## What I changed
 
