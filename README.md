@@ -39,25 +39,7 @@ Scanning captures include TCP SYN, TCP connect, UDP, ACK, FIN, NULL, and XMAS sc
 
 The dataset includes 250 knocking captures, including TCP and UDP knocking traffic. Successful recognition does not imply that firewall access was granted.
 
-## 4. Dataset Files
-
-The final dataset archive is distributed through GitHub Releases.
-
-Download CSCE765_Dataset_949.zip and extract it into the repository root.
-
-The resulting data directory contains:
-
-| File | Purpose |
-|---|---|
-| metadata.csv | Experiment labels, parameters, and provenance |
-| features.csv | Machine learning feature dataset |
-| capture_validation.csv | Final capture validation records |
-| pcaps/ | Raw packet captures |
-| SHA256SUMS.txt | Dataset integrity checksums |
-| feature_extraction_skipped.csv | Records excluded from feature extraction |
-| recognition/ | Recognition evidence for newer knocking captures |
-
-## 5. Feature Extraction
+## 6. Feature Extraction
 
 The feature extraction pipeline processes raw PCAP files and generates 29 predictive features for each usable capture.
 
@@ -104,7 +86,7 @@ The feature extraction pipeline processes raw PCAP files and generates 29 predic
 
 The feature dataset additionally contains four identification columns: run_id, label, group_id, and subtype.
 
-## 6. Reproducibility
+## 7. Reproducibility
 
 The repository supports verification of the released dataset and regeneration of its predictive features.
 
@@ -112,7 +94,7 @@ The archived captures are the authoritative source for reproducing the analysis.
 
 All necessary scripts are in the experiment directory.
 
-### 6.1 Install Dependencies
+### Install Dependencies
 
 Create a Python virtual environment:
 
@@ -122,17 +104,17 @@ source .venv-features/bin/activate
 pip install -r requirements-features.txt
 ```
 
-### 6.2 Extract the Dataset
+### Extract the Dataset
 
 After downloading the dataset archive, extract it into the repository root
 
-### 6.3 Verify Dataset Checksums
+### Verify Dataset Checksums
 
 ```bash
 sha256sum -c data/SHA256SUMS.txt --quiet
 ```
 
-### 6.4 Verify Dataset Integrity
+### Verify Dataset Integrity
 
 ```bash
 python scripts/verify_dataset.py
@@ -140,7 +122,7 @@ python scripts/verify_dataset.py
 
 The verification checks capture counts, record identifiers, class distributions, feature completeness, duplicate captures, and validation consistency.
 
-### 6.5 Regenerate Features
+### Regenerate Features
 
 ```bash
 mkdir -p run
@@ -173,13 +155,13 @@ pd.testing.assert_frame_equal(
 print("Feature reproducibility: PASS")
 ```
 
-### 6.6 Run Automated Tests
+### Run Automated Tests
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-### 6.7 Run Machine Learning Experiments
+### Run Machine Learning Experiments
 
 Install the additional notebook and analysis dependencies in the Python environment:
 
