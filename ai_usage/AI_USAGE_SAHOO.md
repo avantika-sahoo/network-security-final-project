@@ -52,11 +52,7 @@ I executed the suggested commands and scripts in the virtual machine environment
 
 The final dataset was validated through the following checks:
 
-- Verified the integrity of all 949 PCAP captures.
-
 - Confirmed that no duplicate PCAP files were present.
-
-- Verified that 946 feature records contained 29 predictive features without missing or infinite feature values.
 
 - Checked consistency between metadata, feature records, validation records, and PCAP filenames.
 
